@@ -1,0 +1,103 @@
+Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: ANCA-assoziierte Vaskulitis.
+
+Guten Morgen und willkommen zum Rheuma-Update. Heute geht es um die ANCA-assoziierten Vaskulitiden, genauer um die Granulomatose mit Polyangiitis, kurz GPA, und die mikroskopische Polyangiitis, kurz MPA. ANCA steht für anti-neutrophile zytoplasmatische Antikörper. Die eosinophile Form, die EGPA, bekommt später eine eigene Folge.
+
+Drei Dinge vorweg, die Sie sich heute merken sollten.
+
+Erstens: Avacopan ist in der EU nicht mehr zugelassen. Die Europäische Kommission hat die Zulassung im August 2026 widerrufen. Grund sind Zweifel an der Datenintegrität der Zulassungsstudie ADVOCATE und schwere Leberschäden. Das New England Journal of Medicine hat die ADVOCATE-Publikation zurückgezogen. Wer noch Patienten mit Avacopan hat, muss umstellen.
+
+Zweitens: Das Grundgerüst der Therapie steht stabil. Die deutsche S3-Leitlinie von 2024, die EULAR-Empfehlungen und die britischen BSR-Empfehlungen von 2025 sind sich einig: Induktion mit Rituximab oder Cyclophosphamid, reduziertes Steroidschema nach PEXIVAS, Erhaltung mit Rituximab über mindestens zwei bis drei Jahre.
+
+Drittens: Bei den neuen Substanzen gibt es wenig Zählbares. Abatacept ist bei rezidivierender, nicht schwerer GPA in einer randomisierten Studie gescheitert. CAR-T-Zellen werden geprüft, aber noch in Phase 2.
+
+Schauen wir uns das der Reihe nach an.
+
+Leitlinienstand
+
+Beginnen wir mit dem Leitlinienstand. Für Deutschland gilt die S3-Leitlinie Diagnostik und Therapie der ANCA-assoziierten Vaskulitiden. Federführend ist die Deutsche Gesellschaft für Rheumatologie, kurz DGRh, gemeinsam mit Nephrologie, HNO, Pneumologie und weiteren Fächern. Erstveröffentlicht im August 2024 im AWMF-Register, die Langfassung erschien 2025 in der Zeitschrift für Rheumatologie. Die nächste Überprüfung ist für 2029 geplant. Die Empfehlungen haben überwiegend den Literaturstand 2023.
+
+Was sagt die S3-Leitlinie? Bei organ- oder lebensbedrohlicher GPA oder MPA: Glukokortikoide plus Rituximab oder Cyclophosphamid, Empfehlungsgrad A. Beim Rezidiv wird Rituximab bevorzugt. Bei nicht organbedrohender Erkrankung: Glukokortikoide plus Methotrexat oder Rituximab, Mycophenolat-Mofetil ist eine Alternative.
+
+Zum Steroid: Start mit 50 bis 75 Milligramm Prednisolon-Äquivalent pro Tag, gewichtsadaptiert, dann zügig reduzieren auf 5 bis 7,5 Milligramm bis Woche 15 bis 16. Das ist das reduzierte Schema aus der PEXIVAS-Studie, Empfehlungsgrad A mit höchstem Evidenzlevel. Bei nicht organbedrohender Erkrankung unter Rituximab kann man mit 0,5 Milligramm pro Kilogramm starten, so wie in der LoVAS-Studie.
+
+Die Plasmapherese ist nur noch eine Kann-Empfehlung, und zwar für ausgewählte Patienten mit aktiver Nierenbeteiligung und einem Kreatinin über 300 Mikromol pro Liter. Früher lag die Schwelle bei 500.
+
+Erhaltung: Rituximab 500 Milligramm alle 6 Monate, Empfehlungsgrad A. Alternativen sind Azathioprin und Methotrexat. Dauer: mit Rituximab mindestens 36 Monate, mit konventionellen Mitteln mindestens 48 Monate. Wichtig für den Alltag: Pneumocystis-Prophylaxe mit Cotrimoxazol bei mehr als 15 Milligramm Prednisolon über mehr als 4 Wochen, nach Rituximab-Induktion und unter Cyclophosphamid. Außerdem IgG-Spiegel unter Rituximab kontrollieren.
+
+Eine Empfehlung der S3-Leitlinie ist inzwischen überholt: Avacopan durfte dort ergänzend zu Rituximab oder Cyclophosphamid gegeben werden, um Steroid einzusparen. Diese Option gibt es in der EU nicht mehr. Dazu gleich mehr.
+
+Wie sehen es die anderen Fachgesellschaften? Die EULAR-Empfehlungen, Update 2022, publiziert Anfang 2024 in den Annals of the Rheumatic Diseases, entsprechen im Kern der S3-Leitlinie. Rituximab oder Cyclophosphamid zur Induktion, PEXIVAS-Steroidschema, Rituximab zur Erhaltung über 24 bis 48 Monate, länger bei Patienten mit Rezidiven.
+
+Neu ist die Empfehlung der British Society for Rheumatology, kurz BSR, vom Juni 2025 in Rheumatology. Sie ersetzt die britische Leitlinie von 2014 und hat 26 Empfehlungen. Drei Punkte sind bemerkenswert. Erstens: Jede aktive AAV soll als potenziell organ- oder lebensbedrohlich behandelt werden. Zweitens: Bei schwerer Erkrankung kann man Cyclophosphamid und Rituximab kombinieren. Drittens: Bei Nasen- und Nebenhöhlenbefall soll auf Kokain gescreent werden, weil Levamisol-verunreinigtes Kokain eine ANCA-Vaskulitis imitieren kann. Den Begriff limitierte GPA möchte die BSR nicht mehr verwenden.
+
+Die Leitlinie der amerikanischen ACR und der Vasculitis Foundation stammt von 2021. Hier gibt es zwei echte Unterschiede. Bei nicht schwerer GPA bevorzugt die ACR Methotrexat vor Rituximab. Und gegen die routinemäßige Plasmapherese spricht sie sich bedingt aus, auch bei alveolärer Hämorrhagie.
+
+Die nephrologische KDIGO-Leitlinie von 2024 ist die einzige, die eine Plasmapherese bei diffuser alveolärer Blutung mit Hypoxämie erwägen lässt. Für die Erhaltungsdauer nennt sie 18 Monate bis 4 Jahre. Bei dialysepflichtigen Patienten ohne extrarenale Aktivität kann die Immunsuppression nach 3 Monaten beendet werden.
+
+Neue Studien und Zulassungen
+
+Kommen wir zu den Studien und Zulassungen. Das wichtigste Thema des Jahres ist leider kein Fortschritt, sondern ein Rückschritt: Avacopan.
+
+Zur Erinnerung: Avacopan ist ein oraler Hemmer des C5a-Rezeptors. Die Phase-III-Studie ADVOCATE erschien 2021 im New England Journal of Medicine. 331 Patienten mit neu diagnostizierter oder rezidivierender GPA oder MPA bekamen Rituximab oder Cyclophosphamid, dazu entweder Avacopan oder ein Prednison-Ausschleichschema. In Woche 26 war Avacopan nicht unterlegen. In Woche 52 lag die anhaltende Remission bei 65,7 gegen 54,9 Prozent, das galt als Überlegenheit. Auf dieser Basis kam die EU-Zulassung 2022.
+
+Was ist passiert? Laut der amerikanischen Arzneimittelbehörde FDA wurden nach Datenbankschluss und Entblindung die Endpunkte von 9 Patienten neu bewertet, bei 5 Patienten im Avacopan-Arm änderte sich der Status. Das wurde der Behörde und der Fachwelt nicht offengelegt. Die Arzneimittelkommission der deutschen Ärzteschaft, kurz AkdÄ, berichtet im Oktober 2026: Der p-Wert für den primären Endpunkt lag ursprünglich bei 0,10, nach der Neubewertung bei 0,013.
+
+Die Folgen in zeitlicher Reihenfolge. Januar 2026: Die Europäische Kommission startet ein Überprüfungsverfahren nach Artikel 20. April 2026: Die FDA schlägt vor, die US-Zulassung zurückzunehmen. Ende Juni 2026: Das New England Journal zieht die ADVOCATE-Publikation zurück, auf Wunsch der beiden akademischen Autoren David Jayne und Peter Merkel. Zur gleichen Zeit empfiehlt der Ausschuss für Humanarzneimittel der EMA, der CHMP, den Widerruf der Zulassung. Im Juli folgt ein Rote-Hand-Brief. Am 4. August 2026 widerruft die Europäische Kommission die Zulassung. Seitdem ist Tavneos in Deutschland nicht mehr verkehrsfähig, Apotheken dürfen es nicht mehr abgeben.
+
+Der zweite Grund ist die Lebertoxizität. Die FDA zählte 76 Fälle von medikamentös bedingtem Leberschaden, die möglicherweise oder wahrscheinlich mit Avacopan zusammenhängen. 74 davon waren schwer, 7 zeigten bioptisch ein Vanishing-Bile-Duct-Syndrom, also einen Schwund der Gallengänge, 8 Patienten starben. Die meisten Fälle stammten aus Japan, im Mittel traten sie 46 Tage nach Therapiebeginn auf.
+
+Der Hersteller hat eine verblindete Neubewertung des gesamten ADVOCATE-Datensatzes durch ein unabhängiges Institut veranlasst. Sie liegt als Preprint vor, also noch nicht peer-reviewt. Ergebnis: Remission in Woche 26 bei 68,1 gegen 67,1 Prozent, Nichtunterlegenheit bestätigt. Anhaltende Remission in Woche 52 bei 61,4 gegen 52,4 Prozent, Differenz 9,8 Prozentpunkte, das 95-Prozent-Konfidenzintervall reicht von minus 0,3 bis plus 19,9. Die Überlegenheit ist damit nicht mehr belegt. Die EMA hat diese Neubewertung nicht als ausreichend angesehen. Der Gemeinsame Bundesausschuss, kurz G-BA, hatte schon im März 2026 keinen Zusatznutzen festgestellt. In den USA ist Avacopan nach letztem Stand weiter auf dem Markt, das Verfahren zur Rücknahme läuft. Der Hersteller widerspricht der FDA.
+
+Nun zu den anderen Studien. Abatacept, die ABROGATE-Studie, publiziert 2025 in Arthritis and Rheumatology. Randomisiert, doppelblind, placebokontrolliert. 65 Patienten mit rezidivierender, nicht schwerer GPA bekamen Abatacept 125 Milligramm subkutan wöchentlich oder Placebo, jeweils mit Prednison 30 Milligramm, ausgeschlichen bis Woche 12. Primärer Endpunkt war das Therapieversagen, also Rezidiv, Verschlechterung oder keine Remission bis Monat 6. Ergebnis: 22 von 34 unter Abatacept gegen 23 von 31 unter Placebo, kein signifikanter Unterschied. Abatacept ist bei der GPA damit keine Option.
+
+Vom EULAR-Kongress 2026 gibt es zwei Arbeiten, beide nur als Abstract, also noch nicht peer-reviewt. Eine kleine randomisierte Studie aus Großbritannien mit 34 Patienten mit PR3-ANCA-Vaskulitis prüfte Rituximab plus Belimumab gegen Rituximab plus Placebo. Die Zeit bis zur Remission war kürzer, 42 gegen 91 Tage. Bei der ANCA-Negativierung und bei Rezidiven gab es keinen signifikanten Unterschied. Das ist hypothesengenerierend, nicht mehr.
+
+Praxisnäher ist eine Kohorte aus drei griechischen Zentren mit 171 Patienten in der Erhaltungsphase und gut 7 Jahren Nachbeobachtung. Rituximab war mit weniger schweren Schüben verbunden. Niedrig dosierte Glukokortikoide unter 7,5 Milligramm pro Tag schützten dagegen nicht vor schweren Schüben, waren aber mit mehr Organschäden und Krankenhausaufenthalten verbunden. Das ist eine Beobachtungsstudie, aber sie stützt den Trend, das Steroid nach erreichter Remission ganz abzusetzen.
+
+Zur Rituximab-Dosis in der Erhaltung gibt es eine Modellierungsstudie in eBioMedicine 2025 mit 121 Patienten aus der Versorgung. Höhere oder häufigere Dosen brachten mehr serologische Remission, aber auch mehr Hypogammaglobulinämie. Am günstigsten schnitt 500 Milligramm alle 6 Monate ab, also genau das Leitlinienschema. Das ist eine Simulation, keine randomisierte Studie.
+
+Was ändert sich in der Sprechstunde?
+
+Was ändert sich nun in der Sprechstunde?
+
+Erstens: Avacopan. Keine Neueinstellungen. Patienten, die noch Avacopan einnehmen, aktiv kontaktieren und die Therapie beenden. So steht es im Rote-Hand-Brief der EMA, und so sieht es inzwischen auch die AkdÄ. Die DGRh-Stellungnahme vom Juli 2026 war noch vor dem endgültigen Widerruf entstanden und hatte eine Fortführung nach individueller Abwägung zugelassen. Das ist durch den Widerruf überholt. Einen festen Steroidplan für die Umstellung gibt keine Behörde vor. Praktisch heißt das: Krankheitsaktivität prüfen, die Erhaltung mit Rituximab sicherstellen, und wenn nötig ein kurzes, niedrig dosiertes Steroidschema nach PEXIVAS einsetzen. Bis zum Absetzen die Leberwerte weiter engmaschig kontrollieren. Bei Cholestasezeichen sofort stoppen.
+
+Zweitens: Das Steroidsparen gelingt jetzt über das Schema, nicht über ein Zusatzmedikament. Das reduzierte PEXIVAS-Schema ist Standard: Start mit 50 bis 75 Milligramm, nach 4 bis 5 Monaten bei 5 Milligramm. Ziel ist, nach erreichter Remission innerhalb von 6 bis 12 Monaten ganz auszuschleichen. Die griechischen Daten vom EULAR-Kongress sprechen dafür, nicht auf Dauer bei 5 Milligramm stehen zu bleiben.
+
+Drittens: Rituximab ist das Rückgrat. Zur Induktion bei schwerer Erkrankung gleichwertig zu Cyclophosphamid, beim Rezidiv bevorzugt. Zur Erhaltung 500 Milligramm alle 6 Monate über mindestens 36 Monate nach S3-Leitlinie. Vor jeder Gabe an IgG, Infektionen und Impfstatus denken. Cotrimoxazol-Prophylaxe nicht vergessen.
+
+Viertens: Die Plasmapherese ist kein Automatismus mehr. Erwägen bei aktiver Glomerulonephritis mit Kreatinin über 300 Mikromol pro Liter. Bei isolierter alveolärer Blutung sind sich die Leitlinien uneinig, die KDIGO ist hier am offensten.
+
+Fünftens: Bei Nasen- und Nebenhöhlenbefall mit ANCA-Nachweis an Kokain denken und gezielt fragen. Das empfiehlt die BSR seit 2025 ausdrücklich.
+
+Sechstens: Diagnostik. Die S3-Leitlinie empfiehlt Immunoassays für PR3- und MPO-ANCA als primären Test, nicht mehr die Immunfluoreszenz als Suchtest. Eine Biopsie soll angestrebt werden.
+
+Ausblick
+
+Ein Blick nach vorn.
+
+CAR-T-Zellen gegen CD19 werden nun auch bei der ANCA-Vaskulitis geprüft. Novartis untersucht Rapcabtagen-Autoleucel in einer randomisierten, aktiv kontrollierten Phase-2-Studie bei schwerer aktiver GPA oder MPA, geplant sind 126 Patienten, Abschluss voraussichtlich 2030. In Deutschland läuft die akademische IDEAL-Studie mit KYV-101 bei refraktärer AAV, eine kleine Phase 1 und 2 mit 8 Patienten. Ergebnisse gibt es noch nicht.
+
+Die britische ObiVas-Studie vergleicht Obinutuzumab mit Rituximab bei PR3-ANCA-Vaskulitis. Das ist eine Phase 2 mit mechanistischem Endpunkt, nämlich B-Zellen in der Nasenschleimhaut. Die Rekrutierung sollte 2026 abgeschlossen sein.
+
+Eine echte Phase-III-Studie mit neuem Wirkprinzip bei GPA oder MPA, die kurz vor dem Abschluss steht, habe ich nicht gefunden. Das ist die ehrliche Lage: Nach dem Wegfall von Avacopan gibt es aktuell keine zugelassene steroidsparende Zusatztherapie bei GPA und MPA in der EU. Bei der EGPA ist das anders, darüber sprechen wir in einer eigenen Folge.
+
+Zu beobachten bleibt außerdem, wie die FDA in den USA entscheidet und ob die Fachgesellschaften ihre Leitlinien formal anpassen. Ein Amendment der S3-Leitlinie zu Avacopan ist bisher nicht veröffentlicht.
+
+Merksätze
+
+Zum Schluss die Merksätze.
+
+Erstens: Avacopan ist in der EU seit August 2026 nicht mehr zugelassen. Keine Neueinstellungen, laufende Therapien beenden und umstellen.
+
+Zweitens: Induktion bei schwerer GPA oder MPA mit Rituximab oder Cyclophosphamid, beim Rezidiv Rituximab.
+
+Drittens: Steroid nach dem reduzierten PEXIVAS-Schema, nach 4 bis 5 Monaten bei 5 Milligramm, nach Remission ganz absetzen.
+
+Viertens: Erhaltung mit Rituximab 500 Milligramm alle 6 Monate über mindestens 36 Monate.
+
+Fünftens: Plasmapherese nur erwägen bei Kreatinin über 300 Mikromol pro Liter.
+
+Sechstens: Abatacept wirkt bei rezidivierender GPA nicht. CAR-T ist Studiensache.
+
+Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im ersten Quartal 2027. Am Dienstag geht es weiter mit der systemischen Sklerose. Gute Fahrt und einen guten Tag in der Praxis.
