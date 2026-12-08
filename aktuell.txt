@@ -1,103 +1,105 @@
-Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: ANCA-assoziierte Vaskulitis.
+Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: Systemische Sklerose.
 
-Guten Morgen und willkommen zum Rheuma-Update. Heute geht es um die ANCA-assoziierten Vaskulitiden, genauer um die Granulomatose mit Polyangiitis, kurz GPA, und die mikroskopische Polyangiitis, kurz MPA. ANCA steht für anti-neutrophile zytoplasmatische Antikörper. Die eosinophile Form, die EGPA, bekommt später eine eigene Folge.
+Guten Morgen und willkommen zum Rheuma-Update. Heute geht es um die systemische Sklerose, kurz SSc. Wir sprechen über Haut, Raynaud-Phänomen, digitale Ulzera und den Organbefall. Die Lungenbeteiligung streifen wir heute nur. Die interstitielle Lungenerkrankung bei Kollagenosen bekommt am Donnerstag eine eigene Folge.
 
 Drei Dinge vorweg, die Sie sich heute merken sollten.
 
-Erstens: Avacopan ist in der EU nicht mehr zugelassen. Die Europäische Kommission hat die Zulassung im August 2026 widerrufen. Grund sind Zweifel an der Datenintegrität der Zulassungsstudie ADVOCATE und schwere Leberschäden. Das New England Journal of Medicine hat die ADVOCATE-Publikation zurückgezogen. Wer noch Patienten mit Avacopan hat, muss umstellen.
+Erstens: Deutschland hat seit Juli 2025 erstmals eine eigene Leitlinie zur systemischen Sklerose. Es ist eine S2k-Leitlinie der Deutschen Gesellschaft für Rheumatologie, kurz DGRh. Sie deckt sich weitgehend mit den EULAR-Empfehlungen, geht aber bei Herz, Niere und Mundgesundheit deutlich weiter.
 
-Zweitens: Das Grundgerüst der Therapie steht stabil. Die deutsche S3-Leitlinie von 2024, die EULAR-Empfehlungen und die britischen BSR-Empfehlungen von 2025 sind sich einig: Induktion mit Rituximab oder Cyclophosphamid, reduziertes Steroidschema nach PEXIVAS, Erhaltung mit Rituximab über mindestens zwei bis drei Jahre.
+Zweitens: Bei der Lungenfibrose gibt es ein neues zugelassenes Medikament. Nerandomilast ist seit Juli 2026 in der EU zugelassen, auch für die progrediente pulmonale Fibrose. Das schließt die fortschreitende Lungenfibrose bei systemischer Sklerose ein.
 
-Drittens: Bei den neuen Substanzen gibt es wenig Zählbares. Abatacept ist bei rezidivierender, nicht schwerer GPA in einer randomisierten Studie gescheitert. CAR-T-Zellen werden geprüft, aber noch in Phase 2.
+Drittens: Bei der Haut und der aktiven Erkrankung bleibt fast alles off-label. Zugelassen für die systemische Sklerose ist in Deutschland nur sehr wenig. Und die Zelltherapien rücken näher: Mit Breakfree-SSc läuft die erste Phase-III-Studie mit CAR-T-Zellen bei systemischer Sklerose.
 
 Schauen wir uns das der Reihe nach an.
 
-Leitlinienstand
+Leitlinienstand.
 
-Beginnen wir mit dem Leitlinienstand. Für Deutschland gilt die S3-Leitlinie Diagnostik und Therapie der ANCA-assoziierten Vaskulitiden. Federführend ist die Deutsche Gesellschaft für Rheumatologie, kurz DGRh, gemeinsam mit Nephrologie, HNO, Pneumologie und weiteren Fächern. Erstveröffentlicht im August 2024 im AWMF-Register, die Langfassung erschien 2025 in der Zeitschrift für Rheumatologie. Die nächste Überprüfung ist für 2029 geplant. Die Empfehlungen haben überwiegend den Literaturstand 2023.
+Beginnen wir mit dem Leitlinienstand. Für Deutschland gilt die S2k-Leitlinie Diagnostik und Therapie der systemischen Sklerose, AWMF-Registernummer 060-014. Federführend ist die DGRh, beteiligt sind unter anderem Pneumologie, Kardiologie, Nephrologie, Dermatologie und Zahnmedizin. Erstveröffentlicht im Juli 2025, die nächste Überprüfung ist für Juli 2030 geplant. S2k heißt: Die Empfehlungen sind im strukturierten Konsens entstanden, nicht aus einer systematischen Evidenzaufbereitung.
 
-Was sagt die S3-Leitlinie? Bei organ- oder lebensbedrohlicher GPA oder MPA: Glukokortikoide plus Rituximab oder Cyclophosphamid, Empfehlungsgrad A. Beim Rezidiv wird Rituximab bevorzugt. Bei nicht organbedrohender Erkrankung: Glukokortikoide plus Methotrexat oder Rituximab, Mycophenolat-Mofetil ist eine Alternative.
+Was sagt die deutsche Leitlinie? Zur Diagnostik: Bei jedem Raynaud-Phänomen sollen Kapillarmikroskopie und Autoantikörper bestimmt werden. Bei Erstdiagnose gehören Auskultation, Lungenfunktion mit Diffusionskapazität und ein Dünnschicht-CT des Thorax dazu. Für die pulmonal-arterielle Hypertonie, kurz PAH, soll jährlich das Risiko beurteilt werden, mit NT-proBNP und Echokardiographie. Ob ein Rechtsherzkatheter nötig ist, kann man zum Beispiel mit dem DETECT-Algorithmus entscheiden.
 
-Zum Steroid: Start mit 50 bis 75 Milligramm Prednisolon-Äquivalent pro Tag, gewichtsadaptiert, dann zügig reduzieren auf 5 bis 7,5 Milligramm bis Woche 15 bis 16. Das ist das reduzierte Schema aus der PEXIVAS-Studie, Empfehlungsgrad A mit höchstem Evidenzlevel. Bei nicht organbedrohender Erkrankung unter Rituximab kann man mit 0,5 Milligramm pro Kilogramm starten, so wie in der LoVAS-Studie.
+Zur Haut: Eine fortschreitende Hautsklerose soll immunsuppressiv behandelt werden. Systemische Glukokortikoide sollen dafür nicht eingesetzt werden. Lymphdrainage und Physiotherapie sollen früh beginnen. Für die Calcinosis cutis gibt es keine belegte Therapie.
 
-Die Plasmapherese ist nur noch eine Kann-Empfehlung, und zwar für ausgewählte Patienten mit aktiver Nierenbeteiligung und einem Kreatinin über 300 Mikromol pro Liter. Früher lag die Schwelle bei 500.
+Zur Lunge: Bei Progression oder Risikofaktoren soll immunsuppressiv behandelt werden, und eine antifibrotische Therapie sollte erfolgen. Bei Reflux sollen Protonenpumpenhemmer gegeben werden.
 
-Erhaltung: Rituximab 500 Milligramm alle 6 Monate, Empfehlungsgrad A. Alternativen sind Azathioprin und Methotrexat. Dauer: mit Rituximab mindestens 36 Monate, mit konventionellen Mitteln mindestens 48 Monate. Wichtig für den Alltag: Pneumocystis-Prophylaxe mit Cotrimoxazol bei mehr als 15 Milligramm Prednisolon über mehr als 4 Wochen, nach Rituximab-Induktion und unter Cyclophosphamid. Außerdem IgG-Spiegel unter Rituximab kontrollieren.
+Zum Raynaud-Phänomen und den digitalen Ulzera: Calciumkanalblocker vom Dihydropyridin-Typ können erwogen werden, meist retardiertes Nifedipin. Bei schwerem Raynaud oder Ulzera sollen PDE-5-Hemmer oder intravenöses Iloprost eingesetzt werden. Bosentan soll zur Vorbeugung neuer Ulzera eingesetzt werden. Bei refraktärem Raynaud kann man Sartane, SSRI oder Nitratsalbe versuchen.
 
-Eine Empfehlung der S3-Leitlinie ist inzwischen überholt: Avacopan durfte dort ergänzend zu Rituximab oder Cyclophosphamid gegeben werden, um Steroid einzusparen. Diese Option gibt es in der EU nicht mehr. Dazu gleich mehr.
+Zur Niere: Kreatinin, Eiweiß-Kreatinin-Quotient und Blutdruck alle 6 Monate. Glukokortikoide über 10 Milligramm Prednisolon-Äquivalent pro Tag sollen vermieden werden, besonders bei Antikörpern gegen RNA-Polymerase III. Bei renaler Krise ist der ACE-Hemmer Therapie der Wahl, rasch bis zur Maximaldosis, auch wenn das Kreatinin steigt, und auch an der Dialyse weiter.
 
-Wie sehen es die anderen Fachgesellschaften? Die EULAR-Empfehlungen, Update 2022, publiziert Anfang 2024 in den Annals of the Rheumatic Diseases, entsprechen im Kern der S3-Leitlinie. Rituximab oder Cyclophosphamid zur Induktion, PEXIVAS-Steroidschema, Rituximab zur Erhaltung über 24 bis 48 Monate, länger bei Patienten mit Rezidiven.
+Neu im Vergleich zu EULAR ist ein eigenes Kapitel zum Herzen: Troponin und NT-proBNP mindestens alle 6 Monate, Echo, Ruhe-EKG und Langzeit-EKG mindestens jährlich. Bei Verdacht auf primäre Herzbeteiligung ein Kardio-MRT, keine routinemäßige Myokardbiopsie. Die autologe Stammzelltransplantation soll bei frühen, rasch progredienten Verläufen mit Haut- und Lungenbefall früh besprochen werden, und nur an erfahrenen Zentren erfolgen.
 
-Neu ist die Empfehlung der British Society for Rheumatology, kurz BSR, vom Juni 2025 in Rheumatology. Sie ersetzt die britische Leitlinie von 2014 und hat 26 Empfehlungen. Drei Punkte sind bemerkenswert. Erstens: Jede aktive AAV soll als potenziell organ- oder lebensbedrohlich behandelt werden. Zweitens: Bei schwerer Erkrankung kann man Cyclophosphamid und Rituximab kombinieren. Drittens: Bei Nasen- und Nebenhöhlenbefall soll auf Kokain gescreent werden, weil Levamisol-verunreinigtes Kokain eine ANCA-Vaskulitis imitieren kann. Den Begriff limitierte GPA möchte die BSR nicht mehr verwenden.
+Wie sehen es die anderen Fachgesellschaften? Die EULAR-Empfehlungen, Update 2023, erschienen im Herbst 2024 online in den Annals of the Rheumatic Diseases. Sie haben jetzt 22 statt 16 Empfehlungen. Erstmals werden Biologika und zielgerichtete Substanzen für fibrotische Manifestationen empfohlen. Für die Haut: Methotrexat, Mycophenolat-Mofetil oder Rituximab, bei früher, entzündlicher diffuser Form auch Tocilizumab. Für die Lungenbeteiligung: Mycophenolat, Cyclophosphamid oder Rituximab, dazu Nintedanib allein oder kombiniert mit Mycophenolat, außerdem Tocilizumab. Bei der PAH ist die initiale Kombination aus Endothelin-Rezeptor-Antagonist und PDE-5-Hemmer jetzt Standard, und Warfarin wird ausdrücklich nicht mehr empfohlen.
 
-Die Leitlinie der amerikanischen ACR und der Vasculitis Foundation stammt von 2021. Hier gibt es zwei echte Unterschiede. Bei nicht schwerer GPA bevorzugt die ACR Methotrexat vor Rituximab. Und gegen die routinemäßige Plasmapherese spricht sie sich bedingt aus, auch bei alveolärer Hämorrhagie.
+Ein Unterschied in der Gewichtung: EULAR nennt Calciumkanalblocker beim Raynaud klar als erste Wahl. Die deutsche Leitlinie formuliert das nur als Kann-Empfehlung.
 
-Die nephrologische KDIGO-Leitlinie von 2024 ist die einzige, die eine Plasmapherese bei diffuser alveolärer Blutung mit Hypoxämie erwägen lässt. Für die Erhaltungsdauer nennt sie 18 Monate bis 4 Jahre. Bei dialysepflichtigen Patienten ohne extrarenale Aktivität kann die Immunsuppression nach 3 Monaten beendet werden.
+Die amerikanische ACR hat keine eigene Gesamtleitlinie zur systemischen Sklerose. Es gibt aber die Leitlinie von ACR und dem American College of Chest Physicians zur Lungenbeteiligung bei Kollagenosen, publiziert 2024 in Arthritis and Rheumatology. Für die Lunge bei systemischer Sklerose bevorzugt sie Mycophenolat als erste Wahl. Von Glukokortikoiden in der Erstlinie rät sie wegen der renalen Krise stark ab. Details dazu am Donnerstag.
 
-Neue Studien und Zulassungen
+Neue Studien und Zulassungen.
 
-Kommen wir zu den Studien und Zulassungen. Das wichtigste Thema des Jahres ist leider kein Fortschritt, sondern ein Rückschritt: Avacopan.
+Kommen wir zu den Studien und Zulassungen.
 
-Zur Erinnerung: Avacopan ist ein oraler Hemmer des C5a-Rezeptors. Die Phase-III-Studie ADVOCATE erschien 2021 im New England Journal of Medicine. 331 Patienten mit neu diagnostizierter oder rezidivierender GPA oder MPA bekamen Rituximab oder Cyclophosphamid, dazu entweder Avacopan oder ein Prednison-Ausschleichschema. In Woche 26 war Avacopan nicht unterlegen. In Woche 52 lag die anhaltende Remission bei 65,7 gegen 54,9 Prozent, das galt als Überlegenheit. Auf dieser Basis kam die EU-Zulassung 2022.
+Die wichtigste Zulassung des Jahres betrifft die Lunge. Nerandomilast ist ein oraler, bevorzugt wirkender Hemmer der Phosphodiesterase 4B. Die Europäische Kommission hat ihn am 15. Juli 2026 zugelassen, für die idiopathische Lungenfibrose und für die progrediente pulmonale Fibrose bei Erwachsenen. Grundlage ist unter anderem die Phase-III-Studie FIBRONEER-ILD, publiziert 2025 im New England Journal of Medicine. Darin waren 1.176 Patienten mit fortschreitender Lungenfibrose unterschiedlicher Ursache. Laut EMA lag der FVC-Verlust, also der Verlust an forcierter Vitalkapazität, nach einem Jahr bei etwa 99 Millilitern unter 18 Milligramm zweimal täglich, gegenüber etwa 166 Millilitern unter Placebo.
 
-Was ist passiert? Laut der amerikanischen Arzneimittelbehörde FDA wurden nach Datenbankschluss und Entblindung die Endpunkte von 9 Patienten neu bewertet, bei 5 Patienten im Avacopan-Arm änderte sich der Status. Das wurde der Behörde und der Fachwelt nicht offengelegt. Die Arzneimittelkommission der deutschen Ärzteschaft, kurz AkdÄ, berichtet im Oktober 2026: Der p-Wert für den primären Endpunkt lag ursprünglich bei 0,10, nach der Neubewertung bei 0,013.
+Für uns interessant ist die Untergruppe mit autoimmun bedingter Lungenfibrose. Das waren 325 Patienten, darunter Patienten mit systemischer Sklerose. Diese Analyse wurde auf dem EULAR-Kongress 2026 vorgestellt und ist noch nicht peer-reviewt. Der FVC-Unterschied zu Placebo lag bei etwa 42 bis 46 Millilitern, die Konfidenzintervalle schließen aber die Null ein. Bei der Gesamtsterblichkeit zeigte sich ein nominal signifikanter Vorteil, Hazard Ratio 0,28 unter 18 Milligramm. Das ist eine Subgruppe mit wenigen Ereignissen. Ich würde das als ermutigend, aber nicht als belegt bewerten. Eine Auswertung nur für die systemische Sklerose wurde dort nicht berichtet. Eine Nutzenbewertung des Gemeinsamen Bundesausschusses, kurz G-BA, zu Nerandomilast habe ich bis heute nicht gefunden.
 
-Die Folgen in zeitlicher Reihenfolge. Januar 2026: Die Europäische Kommission startet ein Überprüfungsverfahren nach Artikel 20. April 2026: Die FDA schlägt vor, die US-Zulassung zurückzunehmen. Ende Juni 2026: Das New England Journal zieht die ADVOCATE-Publikation zurück, auf Wunsch der beiden akademischen Autoren David Jayne und Peter Merkel. Zur gleichen Zeit empfiehlt der Ausschuss für Humanarzneimittel der EMA, der CHMP, den Widerruf der Zulassung. Im Juli folgt ein Rote-Hand-Brief. Am 4. August 2026 widerruft die Europäische Kommission die Zulassung. Seitdem ist Tavneos in Deutschland nicht mehr verkehrsfähig, Apotheken dürfen es nicht mehr abgeben.
+Zur Einordnung: Nintedanib ist in der EU schon seit 2020 für die Lungenbeteiligung bei systemischer Sklerose zugelassen, auf Basis der SENSCIS-Studie. Tocilizumab ist dafür nur in den USA zugelassen. In Deutschland ist sein Einsatz bei systemischer Sklerose off-label, ebenso wie Rituximab, Mycophenolat und Methotrexat. Bei den digitalen Ulzera ist Bosentan zugelassen, und zwar zur Vorbeugung neuer Ulzera. Ob intravenöses Iloprost beim sklerodermiebedingten Raynaud im Zulassungstext steht, sollten Sie in der Fachinformation Ihres Präparats prüfen; ich konnte es nicht sicher klären. Darauf weist auch die CME-Fortbildung von Schulz und Müller-Ladner im Hessischen Ärzteblatt 2026 hin: Alle spezifisch immunsuppressiven Therapien bei systemischer Sklerose sind in Deutschland off-label.
 
-Der zweite Grund ist die Lebertoxizität. Die FDA zählte 76 Fälle von medikamentös bedingtem Leberschaden, die möglicherweise oder wahrscheinlich mit Avacopan zusammenhängen. 74 davon waren schwer, 7 zeigten bioptisch ein Vanishing-Bile-Duct-Syndrom, also einen Schwund der Gallengänge, 8 Patienten starben. Die meisten Fälle stammten aus Japan, im Mittel traten sie 46 Tage nach Therapiebeginn auf.
+Wie wird in Europa tatsächlich behandelt? Das zeigt eine Auswertung des europäischen Registers EUSTAR, 2026 in Arthritis and Rheumatology. Immunsuppressiva machen bei der Lungenbeteiligung inzwischen mehr als die Hälfte der Erstverordnungen aus. Immunsuppression zuerst, Antifibrotika dazu bei Progression, das ist die gelebte Praxis.
 
-Der Hersteller hat eine verblindete Neubewertung des gesamten ADVOCATE-Datensatzes durch ein unabhängiges Institut veranlasst. Sie liegt als Preprint vor, also noch nicht peer-reviewt. Ergebnis: Remission in Woche 26 bei 68,1 gegen 67,1 Prozent, Nichtunterlegenheit bestätigt. Anhaltende Remission in Woche 52 bei 61,4 gegen 52,4 Prozent, Differenz 9,8 Prozentpunkte, das 95-Prozent-Konfidenzintervall reicht von minus 0,3 bis plus 19,9. Die Überlegenheit ist damit nicht mehr belegt. Die EMA hat diese Neubewertung nicht als ausreichend angesehen. Der Gemeinsame Bundesausschuss, kurz G-BA, hatte schon im März 2026 keinen Zusatznutzen festgestellt. In den USA ist Avacopan nach letztem Stand weiter auf dem Markt, das Verfahren zur Rücknahme läuft. Der Hersteller widerspricht der FDA.
+Eine neue Phase-III-Studie zur Haut gibt es aus Russland. Die LIBERIUS-Studie prüfte Divozilimab, einen Antikörper gegen CD20, gegen Placebo. 151 Patienten mit mRSS zwischen 10 und 20 Punkten, also nur mäßiger Hautsklerose. mRSS ist der modifizierte Rodnan-Hautscore. Nach 48 Wochen sank der Score um 5,8 gegen 2,7 Punkte, Differenz minus 3,1 Punkte, 95-Prozent-Konfidenzintervall minus 4,5 bis minus 1,7. Publiziert 2026 in einer russischen Fachzeitschrift, gesponsert vom Hersteller. Divozilimab ist in der EU nicht zugelassen. Für uns ist die Studie vor allem eine Bestätigung des B-Zell-Prinzips, das wir mit Rituximab schon off-label nutzen.
 
-Nun zu den anderen Studien. Abatacept, die ABROGATE-Studie, publiziert 2025 in Arthritis and Rheumatology. Randomisiert, doppelblind, placebokontrolliert. 65 Patienten mit rezidivierender, nicht schwerer GPA bekamen Abatacept 125 Milligramm subkutan wöchentlich oder Placebo, jeweils mit Prednison 30 Milligramm, ausgeschlichen bis Woche 12. Primärer Endpunkt war das Therapieversagen, also Rezidiv, Verschlechterung oder keine Remission bis Monat 6. Ergebnis: 22 von 34 unter Abatacept gegen 23 von 31 unter Placebo, kein signifikanter Unterschied. Abatacept ist bei der GPA damit keine Option.
+Dann zu den Zelltherapien. Vom EULAR-Kongress 2026 gibt es mehrere kleine, offene Studien, alle noch nicht peer-reviewt. Novartis zeigte erste Daten zu Rapcabtagen-Autoleucel, einer CD19-CAR-T-Zelltherapie. Bei 6 Patienten mit diffuser systemischer Sklerose sank der Hautscore im Median um 17,5 Punkte, also um knapp die Hälfte. Ein Zytokinfreisetzungssyndrom trat bei allen 6 auf, meist leicht. Eine chinesische Gruppe berichtete über 11 Patienten mit einer dualen CAR-T-Zelltherapie gegen CD19 und BCMA. Der mediane Hautscore fiel von 19 auf 2 Punkte nach 6 Monaten.
 
-Vom EULAR-Kongress 2026 gibt es zwei Arbeiten, beide nur als Abstract, also noch nicht peer-reviewt. Eine kleine randomisierte Studie aus Großbritannien mit 34 Patienten mit PR3-ANCA-Vaskulitis prüfte Rituximab plus Belimumab gegen Rituximab plus Placebo. Die Zeit bis zur Remission war kürzer, 42 gegen 91 Tage. Bei der ANCA-Negativierung und bei Rezidiven gab es keinen signifikanten Unterschied. Das ist hypothesengenerierend, nicht mehr.
+Peer-reviewt ist eine Arbeit aus Erlangen, Heidelberg und Düsseldorf in Nature Medicine 2026. 5 Patienten mit therapierefraktärer systemischer Sklerose erhielten im Heilversuch Teclistamab, einen bispezifischen T-Zell-Engager gegen BCMA und CD3. Die Hautfibrose besserte sich, die Lunge blieb stabil. Allerdings hatten alle 5 ein Zytokinfreisetzungssyndrom, bis Grad 3. All das ist Phase 1 oder 2, ohne Kontrollgruppe, und gehört an spezialisierte Zentren.
 
-Praxisnäher ist eine Kohorte aus drei griechischen Zentren mit 171 Patienten in der Erhaltungsphase und gut 7 Jahren Nachbeobachtung. Rituximab war mit weniger schweren Schüben verbunden. Niedrig dosierte Glukokortikoide unter 7,5 Milligramm pro Tag schützten dagegen nicht vor schweren Schüben, waren aber mit mehr Organschäden und Krankenhausaufenthalten verbunden. Das ist eine Beobachtungsstudie, aber sie stützt den Trend, das Steroid nach erreichter Remission ganz abzusetzen.
+Sicherheitsmeldungen: Neue Rote-Hand-Briefe oder Signale des PRAC, also des Sicherheitsausschusses der EMA, speziell zu Bosentan, Iloprost oder Nintedanib habe ich für die letzten 24 Monate nicht gefunden.
 
-Zur Rituximab-Dosis in der Erhaltung gibt es eine Modellierungsstudie in eBioMedicine 2025 mit 121 Patienten aus der Versorgung. Höhere oder häufigere Dosen brachten mehr serologische Remission, aber auch mehr Hypogammaglobulinämie. Am günstigsten schnitt 500 Milligramm alle 6 Monate ab, also genau das Leitlinienschema. Das ist eine Simulation, keine randomisierte Studie.
-
-Was ändert sich in der Sprechstunde?
+Was ändert sich in der Sprechstunde?.
 
 Was ändert sich nun in der Sprechstunde?
 
-Erstens: Avacopan. Keine Neueinstellungen. Patienten, die noch Avacopan einnehmen, aktiv kontaktieren und die Therapie beenden. So steht es im Rote-Hand-Brief der EMA, und so sieht es inzwischen auch die AkdÄ. Die DGRh-Stellungnahme vom Juli 2026 war noch vor dem endgültigen Widerruf entstanden und hatte eine Fortführung nach individueller Abwägung zugelassen. Das ist durch den Widerruf überholt. Einen festen Steroidplan für die Umstellung gibt keine Behörde vor. Praktisch heißt das: Krankheitsaktivität prüfen, die Erhaltung mit Rituximab sicherstellen, und wenn nötig ein kurzes, niedrig dosiertes Steroidschema nach PEXIVAS einsetzen. Bis zum Absetzen die Leberwerte weiter engmaschig kontrollieren. Bei Cholestasezeichen sofort stoppen.
+Erstens: Die Leitlinie fordert ein strukturiertes Screening, und das ist der eigentliche Hebel. Bei jedem neuen Raynaud: Kapillarmikroskopie und Antikörper. Bei Diagnose: Lungenfunktion mit Diffusionskapazität und Dünnschicht-CT. Danach jährlich Echo und NT-proBNP. Alle 6 Monate Troponin, NT-proBNP, Kreatinin, Urin und Blutdruck. Es lohnt sich, das als feste Checkliste in die Praxissoftware zu legen.
 
-Zweitens: Das Steroidsparen gelingt jetzt über das Schema, nicht über ein Zusatzmedikament. Das reduzierte PEXIVAS-Schema ist Standard: Start mit 50 bis 75 Milligramm, nach 4 bis 5 Monaten bei 5 Milligramm. Ziel ist, nach erreichter Remission innerhalb von 6 bis 12 Monaten ganz auszuschleichen. Die griechischen Daten vom EULAR-Kongress sprechen dafür, nicht auf Dauer bei 5 Milligramm stehen zu bleiben.
+Zweitens: Steroide sparsam. Keine systemischen Glukokortikoide für die Haut. Wenn überhaupt, dann unter 10 Milligramm Prednisolon pro Tag, und bei RNA-Polymerase-III-Antikörpern oder früher diffuser Form den Blutdruck zu Hause messen lassen. Bei Steroidbedarf in diesen Risikogruppen die Nierenfunktion wöchentlich kontrollieren.
 
-Drittens: Rituximab ist das Rückgrat. Zur Induktion bei schwerer Erkrankung gleichwertig zu Cyclophosphamid, beim Rezidiv bevorzugt. Zur Erhaltung 500 Milligramm alle 6 Monate über mindestens 36 Monate nach S3-Leitlinie. Vor jeder Gabe an IgG, Infektionen und Impfstatus denken. Cotrimoxazol-Prophylaxe nicht vergessen.
+Drittens: Die Haut wird aktiv behandelt, wenn sie fortschreitet. Mycophenolat bis 2 Gramm pro Tag oder Methotrexat, bei Versagen Rituximab, bei früher entzündlicher diffuser Form Tocilizumab. Das ist alles off-label, also gut dokumentieren und Kostenübernahme vorab klären. Bei frühem, schnell progredientem diffusem Verlauf an die Stammzelltransplantation denken und früh ein Zentrum einbinden.
 
-Viertens: Die Plasmapherese ist kein Automatismus mehr. Erwägen bei aktiver Glomerulonephritis mit Kreatinin über 300 Mikromol pro Liter. Bei isolierter alveolärer Blutung sind sich die Leitlinien uneinig, die KDIGO ist hier am offensten.
+Viertens: Bei der Lunge zuerst immunsuppressiv, meist mit Mycophenolat. Bei Progression ein Antifibrotikum dazu. Neben Nintedanib gibt es jetzt Nerandomilast als zugelassene Option, wenn die Kriterien einer progredienten pulmonalen Fibrose erfüllt sind. Direkte Vergleiche beider Substanzen gibt es nicht. Wer welches Antifibrotikum bekommt, besprechen wir am Donnerstag genauer.
 
-Fünftens: Bei Nasen- und Nebenhöhlenbefall mit ANCA-Nachweis an Kokain denken und gezielt fragen. Das empfiehlt die BSR seit 2025 ausdrücklich.
+Fünftens: Raynaud und Ulzera. Nifedipin retard als Start, bei schweren Verläufen Sildenafil oder Tadalafil, off-label, oder intravenöses Iloprost. Bei wiederkehrenden Ulzera Bosentan zur Prophylaxe, Leberwerte monatlich kontrollieren. Bei Zeichen von Arterienverschlüssen an eine Makroangiopathie denken und ASS erwägen.
 
-Sechstens: Diagnostik. Die S3-Leitlinie empfiehlt Immunoassays für PR3- und MPO-ANCA als primären Test, nicht mehr die Immunfluoreszenz als Suchtest. Eine Biopsie soll angestrebt werden.
+Sechstens: Herz und Zähne gehören jetzt dazu. Herzrhythmusstörungen und Myokardbeteiligung sind eine häufige Todesursache. Die Leitlinie empfiehlt deshalb Langzeit-EKG und Biomarker. Und bei Mikrostomie und Mundtrockenheit regelmäßig zum Zahnarzt überweisen.
 
-Ausblick
+Siebtens: Bei PAH sofort kombinieren. Endothelin-Rezeptor-Antagonist plus PDE-5-Hemmer von Beginn an, keine Antikoagulation mit Warfarin.
+
+Ausblick.
 
 Ein Blick nach vorn.
 
-CAR-T-Zellen gegen CD19 werden nun auch bei der ANCA-Vaskulitis geprüft. Novartis untersucht Rapcabtagen-Autoleucel in einer randomisierten, aktiv kontrollierten Phase-2-Studie bei schwerer aktiver GPA oder MPA, geplant sind 126 Patienten, Abschluss voraussichtlich 2030. In Deutschland läuft die akademische IDEAL-Studie mit KYV-101 bei refraktärer AAV, eine kleine Phase 1 und 2 mit 8 Patienten. Ergebnisse gibt es noch nicht.
+Die erste Phase-III-Studie mit CAR-T-Zellen bei systemischer Sklerose heißt Breakfree-SSc. Bristol Myers Squibb vergleicht dort die CD19-CAR-T-Zelltherapie Zolacabtagen-Autoleucel mit der Standardtherapie bei aktiver systemischer Sklerose. Die Rekrutierung läuft, Ergebnisse gibt es noch nicht.
 
-Die britische ObiVas-Studie vergleicht Obinutuzumab mit Rituximab bei PR3-ANCA-Vaskulitis. Das ist eine Phase 2 mit mechanistischem Endpunkt, nämlich B-Zellen in der Nasenschleimhaut. Die Rekrutierung sollte 2026 abgeschlossen sein.
+Boehringer Ingelheim prüft Nerandomilast jetzt auch gezielt bei der systemischen Sklerose. Die Phase-III-Studie VERANDA-SSc plant rund 450 Patienten mit limitierter oder diffuser Form und einer Krankheitsdauer unter 7 Jahren, gegen Placebo. Sie rekrutiert gerade. Parallel läuft die Plattformstudie CONQUEST, eine Phase 2b bei früher, aktiver Lungenbeteiligung, unter anderem mit Nerandomilast und Amlitelimab, einem Antikörper gegen OX40-Ligand.
 
-Eine echte Phase-III-Studie mit neuem Wirkprinzip bei GPA oder MPA, die kurz vor dem Abschluss steht, habe ich nicht gefunden. Das ist die ehrliche Lage: Nach dem Wegfall von Avacopan gibt es aktuell keine zugelassene steroidsparende Zusatztherapie bei GPA und MPA in der EU. Bei der EGPA ist das anders, darüber sprechen wir in einer eigenen Folge.
+AstraZeneca untersucht Anifrolumab, einen Antikörper gegen den Typ-1-Interferonrezeptor, bei diffuser systemischer Sklerose in der placebokontrollierten DAISY-Studie mit rund 300 Patienten. Primärer Endpunkt ist das kombinierte Ansprechen nach dem revidierten CRISS-Index in Woche 52. Anifrolumab ist bei uns bisher nur für den Lupus zugelassen.
 
-Zu beobachten bleibt außerdem, wie die FDA in den USA entscheidet und ob die Fachgesellschaften ihre Leitlinien formal anpassen. Ein Amendment der S3-Leitlinie zu Avacopan ist bisher nicht veröffentlicht.
+Daneben gibt es mehrere Phase-2-Studien, etwa mit Belimumab bei der Lungenbeteiligung und mit dem Guanylatzyklase-Aktivator Avenciguat. Praxisverändernde Ergebnisse liegen daraus noch nicht vor.
 
-Merksätze
+Merksätze.
 
 Zum Schluss die Merksätze.
 
-Erstens: Avacopan ist in der EU seit August 2026 nicht mehr zugelassen. Keine Neueinstellungen, laufende Therapien beenden und umstellen.
+Erstens: Seit Juli 2025 gibt es die deutsche S2k-Leitlinie zur systemischen Sklerose. Sie fordert ein strukturiertes Screening von Lunge, Herz, Niere und PAH.
 
-Zweitens: Induktion bei schwerer GPA oder MPA mit Rituximab oder Cyclophosphamid, beim Rezidiv Rituximab.
+Zweitens: Keine systemischen Steroide für die Haut. Sonst möglichst unter 10 Milligramm Prednisolon, wegen der renalen Krise.
 
-Drittens: Steroid nach dem reduzierten PEXIVAS-Schema, nach 4 bis 5 Monaten bei 5 Milligramm, nach Remission ganz absetzen.
+Drittens: Fortschreitende Haut und Lunge werden immunsuppressiv behandelt, meist mit Mycophenolat. Das ist in Deutschland off-label.
 
-Viertens: Erhaltung mit Rituximab 500 Milligramm alle 6 Monate über mindestens 36 Monate.
+Viertens: Bei fortschreitender Lungenfibrose kommt ein Antifibrotikum dazu. Neben Nintedanib ist seit Juli 2026 Nerandomilast zugelassen.
 
-Fünftens: Plasmapherese nur erwägen bei Kreatinin über 300 Mikromol pro Liter.
+Fünftens: Bosentan beugt neuen digitalen Ulzera vor. Bei schwerem Raynaud PDE-5-Hemmer oder Iloprost.
 
-Sechstens: Abatacept wirkt bei rezidivierender GPA nicht. CAR-T ist Studiensache.
+Sechstens: Renale Krise heißt ACE-Hemmer bis zur Maximaldosis, auch bei steigendem Kreatinin.
 
-Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im ersten Quartal 2027. Am Dienstag geht es weiter mit der systemischen Sklerose. Gute Fahrt und einen guten Tag in der Praxis.
+Siebtens: CAR-T-Zellen und T-Zell-Engager sind vielversprechend, aber noch Studiensache. Breakfree-SSc ist die erste Phase III.
+
+Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im ersten Quartal 2027. Am Donnerstag geht es weiter mit der interstitiellen Lungenerkrankung bei Kollagenosen und rheumatoider Arthritis. Gute Fahrt und einen guten Tag in der Praxis.
