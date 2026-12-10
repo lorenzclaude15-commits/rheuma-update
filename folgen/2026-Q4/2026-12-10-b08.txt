@@ -1,0 +1,95 @@
+Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: Interstitielle Lungenerkrankung bei Kollagenosen und rheumatoider Arthritis.
+
+Guten Morgen und willkommen zum Rheuma-Update. Heute geht es um die Lunge. Genauer um die interstitielle Lungenerkrankung bei Kollagenosen und bei rheumatoider Arthritis. Ich kürze sie mit ILD ab, nach dem englischen Begriff interstitial lung disease. Wir sprechen über die Lungenbeteiligung bei systemischer Sklerose, bei Myositis, bei rheumatoider Arthritis und beim Sjögren. Und über die progrediente pulmonale Fibrose, kurz PPF, also die fortschreitende Lungenfibrose, egal welcher Ursache.
+
+Drei Dinge vorweg, die Sie sich heute merken sollten.
+
+Erstens: Es gibt die ersten gemeinsamen Leitlinien der European Respiratory Society, kurz ERS, und der EULAR zur ILD bei Bindegewebserkrankungen. Sie erschienen im Herbst 2025 online, parallel im European Respiratory Journal und in den Annals of the Rheumatic Diseases. Die Kernbotschaft: Gesucht wird mit dem hochauflösenden CT. Bei systemischer Sklerose und Mischkollagenose bei allen Patienten.
+
+Zweitens: Für die progrediente pulmonale Fibrose gibt es seit Juli 2026 ein zweites zugelassenes Antifibrotikum. Neben Nintedanib jetzt auch Nerandomilast. Die Nutzenbewertung des Gemeinsamen Bundesausschusses läuft, mit Nintedanib als Vergleich. Der Beschluss ist für Anfang Februar 2027 angekündigt.
+
+Drittens: Bei der rheumatoiden Arthritis mit Lungenbeteiligung bleibt die Evidenz dünn. Es gibt keinen belegten Sieger unter den Biologika. Und Methotrexat ist keine Therapie der ILD, aber auch nicht automatisch ihr Auslöser.
+
+Schauen wir uns das der Reihe nach an.
+
+Leitlinienstand.
+
+Beginnen wir mit den Leitlinien. Für die ILD bei Kollagenosen gibt es in Deutschland keine eigene, entitätenübergreifende Leitlinie. Für die systemische Sklerose gilt die S2k-Leitlinie der DGRh vom Juli 2025, AWMF-Registernummer 060-014. Sie fordert bei Erstdiagnose Lungenfunktion mit Diffusionskapazität und ein Dünnschicht-CT. Bei Progression oder Risikofaktoren soll immunsuppressiv behandelt werden, eine antifibrotische Therapie sollte erfolgen. Für die Diagnostik aller interstitiellen Lungenerkrankungen gibt es die interdisziplinäre S1-Leitlinie der Pneumologen von 2023. Sie setzt auf die Diskussion im interdisziplinären ILD-Board.
+
+Das neue Referenzdokument für Europa sind die ERS-EULAR-Leitlinien. Erstautorin ist Katerina Antoniou, beteiligt sind unter anderem Oliver Distler und Anna-Maria Hoffmann-Vold. Die Leitlinien decken systemische Sklerose, Myositiden, rheumatoide Arthritis, Sjögren, Lupus und Mischkollagenose ab.
+
+Zum Screening. Die stärkste Aussage betrifft das CT. Lungenfunktion allein soll das hochauflösende CT beim Screening nicht ersetzen. Das ist eine starke Empfehlung, gegen die Lungenfunktion als Ersatz. Auch die Lungensonographie soll das CT nicht ersetzen. Wer gescreent wird: bei systemischer Sklerose und bei Mischkollagenose alle Patienten, beides starke Empfehlungen. Bei Myositis alle mit Risikofaktoren, eigentlich fast alle, ausgenommen die Einschlusskörpermyositis. Bei rheumatoider Arthritis und Sjögren nur bei Risikofaktoren. Bei der rheumatoiden Arthritis sind das höheres Alter, Rauchen, Rheumafaktor oder Antikörper gegen citrullinierte Peptide, männliches Geschlecht, erhöhte Entzündungswerte und hohe Gelenkaktivität.
+
+Zur Verlaufskontrolle einer bekannten ILD. Lungenfunktion mit FVC, also forcierter Vitalkapazität, und Diffusionskapazität. Bei systemischer Sklerose alle 3 bis 6 Monate in den ersten 3 bis 5 Jahren. Bei rheumatoider Arthritis alle 3 bis 6 Monate in den ersten 1 bis 2 Jahren. Bei Myositis und Sjögren alle 3 bis 6 Monate im ersten Jahr. Danach jeweils mindestens alle 6 bis 12 Monate. Ein Kontroll-CT nach 1 bis 2 Jahren. Bei Myositis mit Risiko für einen rasch progredienten Verlauf schon nach 3 bis 6 Monaten.
+
+Zur Therapie. Bei systemischer Sklerose ist Tocilizumab die einzige starke Empfehlung, und zwar bei früher diffuser Form mit erhöhten Entzündungswerten oder frisch fortschreitender Hautfibrose. Mycophenolat, Rituximab, Cyclophosphamid und Nintedanib werden bedingt empfohlen, ebenso die Kombination Nintedanib plus Mycophenolat. Bei Myositis-ILD wird Immunsuppression stark empfohlen, Kombinationen einschließlich Glukokortikoiden bedingt. Bei rheumatoider Arthritis, Sjögren, Lupus und Mischkollagenose wird Immunsuppression nur bedingt vorgeschlagen, bei sehr niedriger Evidenz. Pirfenidon wird nur für die rheumatoide Arthritis mit UIP-Muster vorgeschlagen. UIP steht für usual interstitial pneumonia, das fibrotische Muster wie bei der idiopathischen Lungenfibrose. Bei progredienter pulmonaler Fibrose jeder Kollagenose wird Nintedanib vorgeschlagen, auch kombiniert mit einem Immunsuppressivum. Fast alle Empfehlungen sind bedingt, die Evidenz ist überwiegend niedrig.
+
+Und die Amerikaner? Das American College of Rheumatology hat gemeinsam mit den amerikanischen Pneumologen, dem American College of Chest Physicians, zwei Leitlinien 2024 in Arthritis and Rheumatology publiziert. Eine zu Screening und Monitoring, eine zur Therapie. Beim Screening empfehlen sie Lungenfunktion plus CT. Gegen Röntgen-Thorax, 6-Minuten-Gehtest und Bronchoskopie als Screening. Stark gegen eine chirurgische Lungenbiopsie.
+
+Bei der Therapie gibt es Unterschiede zu Europa. Die ACR-Leitlinie bevorzugt bei systemischer Sklerose Mycophenolat als erste Wahl und rät stark von Glukokortikoiden ab, wegen der renalen Krise. Bei Myositis empfiehlt sie zusätzlich Calcineurin-Inhibitoren, bevorzugt Tacrolimus, und JAK-Inhibitoren. Bei der rapid progredienten ILD rät sie zur Kombinationstherapie von Anfang an, bei Antikörpern gegen MDA5 zur Dreifachtherapie, und zur frühen Vorstellung im Transplantationszentrum. Bei rheumatoider Arthritis rät sie bedingt davon ab, Methotrexat, Leflunomid, TNF-Hemmer oder Abatacept als Therapie der ILD einzusetzen. Pirfenidon empfiehlt sie erst bei Progression.
+
+Neue Studien und Zulassungen.
+
+Kommen wir zu den Studien und Zulassungen.
+
+Die wichtigste Zulassung betrifft die progrediente pulmonale Fibrose. Nerandomilast ist ein oraler, bevorzugt wirkender Hemmer der Phosphodiesterase 4B. Die Europäische Kommission hat ihn am 15. Juli 2026 zugelassen, für die idiopathische Lungenfibrose und die progrediente pulmonale Fibrose. Grundlage für die PPF ist die Phase-III-Studie FIBRONEER-ILD, NEJM 2025. 1.176 Patienten mit fortschreitender Lungenfibrose unterschiedlicher Ursache, viele davon mit Kollagenose. Nach 52 Wochen verloren die Patienten unter 18 Milligramm zweimal täglich im Mittel knapp 99 Milliliter FVC. Unter 9 Milligramm knapp 85 Milliliter, unter Placebo knapp 166 Milliliter. Durchfall war die häufigste Nebenwirkung: 37 Prozent unter 18 Milligramm, 30 Prozent unter 9 Milligramm, 25 Prozent unter Placebo. Das ist weniger, als wir von Nintedanib kennen, ein direkter Vergleich fehlt aber.
+
+Die Auswertung der Untergruppe mit autoimmun bedingter Lungenfibrose, 325 Patienten, wurde auf dem EULAR-Kongress 2026 gezeigt. Sie ist noch nicht peer-reviewt. Der FVC-Vorteil gegenüber Placebo lag bei etwa 42 bis 46 Millilitern, die Konfidenzintervalle schließen die Null ein. Bei der Sterblichkeit gab es einen nominal signifikanten Vorteil. Bei wenigen Ereignissen ist das ermutigend, aber nicht belegt.
+
+In Deutschland prüft der G-BA Nerandomilast für die PPF in einem eigenen Verfahren. Zweckmäßige Vergleichstherapie ist Nintedanib. Die Nutzenbewertung des IQWiG erschien am 16. November, die mündliche Anhörung ist am 21. Dezember, der Beschluss ist für Anfang Februar 2027 angekündigt. Verordnungsfähig ist Nerandomilast schon jetzt, der Erstattungsbetrag wird erst nach dem Beschluss verhandelt.
+
+Zur Einordnung der übrigen Medikamente. Nintedanib ist in der EU zugelassen für die ILD bei systemischer Sklerose, für progrediente fibrosierende ILD bei Erwachsenen und für Kinder ab 6 Jahren mit progredienter fibrosierender ILD. Neue Sicherheitssignale des PRAC, also des Sicherheitsausschusses der EMA, oder Rote-Hand-Briefe zu Nintedanib habe ich für die letzten 24 Monate nicht gefunden. Pirfenidon ist in der EU nur für die idiopathische Lungenfibrose zugelassen. Bei rheumatoider Arthritis ist es off-label. Mycophenolat, Rituximab, Cyclophosphamid, Tocilizumab, Tacrolimus und JAK-Inhibitoren sind bei ILD in Deutschland alle off-label. Zur Erinnerung: Die britische RECITAL-Studie von 2023 fand bei schwerer Kollagenose-ILD keinen Unterschied zwischen Rituximab und Cyclophosphamid, bei weniger Nebenwirkungen unter Rituximab.
+
+Zur rheumatoiden Arthritis. Randomisierte Phase-III-Daten zu Biologika mit Lungenendpunkten gibt es weiterhin nicht. Das bestätigt auch die systematische Literaturübersicht zum EULAR-Update der RA-Empfehlungen 2025, Annals 2026. Was wir haben, sind Beobachtungsdaten. Auf dem ACR-Kongress 2025 zeigte die Gruppe um Jeffrey Sparks eine Target-Trial-Emulation aus amerikanischen Medicare-Daten, noch nicht peer-reviewt. Verglichen wurde jeweils mit Rituximab. Der kombinierte Endpunkt war respiratorische Klinikaufnahme, Lungentransplantation oder Tod. Abatacept: Hazard Ratio 0,88, 95-Prozent-Konfidenzintervall 0,76 bis 1,02. JAK-Inhibitoren: 0,75, Intervall 0,51 bis 1,11. Tocilizumab 1,03, TNF-Hemmer 1,01. Kein Präparat war signifikant besser. Die oft gehörte Bevorzugung von Abatacept oder Rituximab ist also eher Erfahrung als Evidenz.
+
+Zum Methotrexat. Eine systematische Übersicht von 2025 mit 19 Studien fand in 14 keinen Zusammenhang zwischen Methotrexat und Entstehung oder Verschlechterung der ILD, in 5 einen Zusammenhang, überwiegend aus asiatischen Kohorten. Die Qualität ist mäßig. Eine internationale Expertengruppe hat 2026 in Lancet Respiratory Medicine einen Konsens zur RA-ILD vorgelegt. Er unterstützt ein gezieltes Screening bei Risikofaktoren und eine individuelle Therapieentscheidung.
+
+Aus der Zeitschrift für Rheumatologie 2026 kommt eine deutsche, monozentrische Studie. Bei 203 seropositiven RA-Patienten wurde Lungenfunktion mit Lungensonographie kombiniert. Bei etwa 16 Prozent bestand der Verdacht auf eine ILD. Die Sensitivität lag bei 93 Prozent, die Spezifität bei 72 Prozent. Der Vergleich mit dem CT gelang allerdings nur bei 43 Patienten. Für die Vorauswahl ist das interessant. Die ERS-EULAR-Leitlinie sagt aber klar: Ultraschall ersetzt das CT nicht.
+
+Zur Myositis. Bei der rasch progredienten ILD mit Antikörpern gegen MDA5 gibt es keine randomisierten Studien. Eine Übersicht aus Japan von 2025 fasst die Kohortendaten zusammen. Unter früher Dreifachtherapie aus hochdosierten Glukokortikoiden, Tacrolimus und intravenösem Cyclophosphamid lag das 6-Monats-Überleben bei 89 Prozent, gegenüber 33 Prozent in einer historischen Kontrollgruppe mit stufenweiser Therapie. Für Tofacitinib, Rituximab, Immunglobuline und Plasmapherese gibt es ebenfalls nur retrospektive Daten.
+
+Und die Zelltherapie: Auf dem EULAR-Kongress 2026 berichtete eine Arbeitsgruppe über 50 Patienten nach CD19-CAR-T-Zelltherapie. Von 8 Myositis-Patienten hatten 3 ein Rezidiv, alle mit Antisynthetase-Antikörpern, einer davon mit ILD. Noch nicht peer-reviewt. CAR-T ist also nicht immer eine Heilung.
+
+Was ändert sich in der Sprechstunde?
+
+Was ändert sich nun in der Sprechstunde?
+
+Erstens: Das Screening wird CT-basiert. Bei jeder neuen systemischen Sklerose und Mischkollagenose ein hochauflösendes CT, zusammen mit Lungenfunktion und Diffusionskapazität. Bei Myositis praktisch immer. Bei rheumatoider Arthritis und Sjögren gezielt bei Risikoprofil: der ältere, rauchende Mann mit hohem Rheumafaktor und hohen Antikörpern gegen citrullinierte Peptide ist der klassische Kandidat. Auskultation auf Knisterrasseln bleibt sinnvoll, ersetzt aber keine Bildgebung.
+
+Zweitens: Feste Kontrollintervalle. Bei bekannter ILD Lungenfunktion alle 3 bis 6 Monate, bei systemischer Sklerose über die ersten Jahre. Belastungs-Sättigung messen, bei Raynaud am Ohr oder an der Stirn, nicht am Finger. Kontroll-CT nach 1 bis 2 Jahren oder früher bei Verdacht auf Progression.
+
+Drittens: Jede ILD gehört ins interdisziplinäre Board mit Pneumologie und Radiologie. Dort wird das Muster festgelegt, UIP oder nicht, und dort wird Progression beurteilt.
+
+Viertens: Die Therapie richtet sich nach Entität und Muster. Bei systemischer Sklerose zuerst Mycophenolat, bei früher entzündlicher diffuser Form Tocilizumab, keine höheren Steroiddosen. Bei Myositis-ILD früh und kombiniert immunsuppressiv, bei MDA5-Antikörpern oder rascher Verschlechterung sofort Dreifachtherapie und früher Kontakt zum Transplantationszentrum. Bei rheumatoider Arthritis die Gelenke und die Lunge gemeinsam denken: Immunsuppression bei entzündlichem Muster, bei fibrotischem UIP-Muster eher früh antifibrotisch.
+
+Fünftens: Bei Progression trotz Therapie ein Antifibrotikum dazu. Als PPF gilt nach der internationalen Definition von 2022: mindestens 2 von 3 Kriterien innerhalb eines Jahres. Mehr Beschwerden, ein FVC-Abfall um mindestens 5 Prozentpunkte oder ein Abfall der Diffusionskapazität um mindestens 10 Prozentpunkte, und zunehmende Fibrose im CT. Zugelassen sind Nintedanib und jetzt Nerandomilast. Nerandomilast ist eine Option bei Nintedanib-Unverträglichkeit, vor allem bei Durchfall. Die Kombination mit Immunsuppression ist erlaubt.
+
+Sechstens: Methotrexat bei stabiler, milder RA-ILD nicht reflexhaft absetzen, sondern im Board individuell entscheiden. Neu ansetzen würde ich es als ILD-Therapie nicht. Und Rauchstopp, Impfungen und Lungenrehabilitation gehören zu jeder ILD-Therapie dazu.
+
+Ausblick.
+
+Ein Blick nach vorn.
+
+Bristol Myers Squibb prüft Admilparant, einen oralen Antagonisten des Lysophosphatidsäure-Rezeptors 1. Die Phase-III-Studie bei der idiopathischen Lungenfibrose, ALOFT-IPF, hat im Oktober 2026 ihren primären Endpunkt mit 60 Milligramm zweimal täglich erreicht, die höhere Dosis nicht. Das sind bisher nur Herstellerangaben, Zahlen fehlen. Die Schwesterstudie ALOFT-PPF mit rund 1.057 Patienten mit progredienter pulmonaler Fibrose ist voll rekrutiert. Ergebnisse werden Anfang 2027 erwartet.
+
+Inhaliertes Treprostinil, bekannt aus der pulmonalen Hypertonie, hat in den Studien TETON-1 und TETON-2 bei idiopathischer Lungenfibrose den FVC-Verlust gebremst, gemeinsam ausgewertet um etwa 112 Milliliter nach 52 Wochen gegenüber Placebo. Die Phase-III-Studie TETON-PPF bei progredienter pulmonaler Fibrose rekrutiert noch, geplant sind rund 700 Patienten, Abschluss voraussichtlich Ende 2027.
+
+Speziell für die systemische Sklerose läuft VERANDA-SSc mit Nerandomilast gegen Placebo, und Breakfree-SSc, die erste Phase III mit CAR-T-Zellen. Darüber haben wir am Dienstag gesprochen. Für Myositis-ILD und RA-ILD gibt es weiterhin keine laufende Phase-III-Studie mit einem zugelassenen Rheumamedikament und Lungenendpunkt, die ich gefunden habe.
+
+Merksätze.
+
+Zum Schluss die Merksätze.
+
+Erstens: Die ERS-EULAR-Leitlinie verlangt CT-Screening. Bei systemischer Sklerose und Mischkollagenose immer, bei Myositis fast immer, bei RA und Sjögren bei Risikofaktoren.
+
+Zweitens: Lungenfunktion und Ultraschall ersetzen das CT beim Screening nicht. Für die Verlaufskontrolle sind sie zentral, anfangs alle 3 bis 6 Monate.
+
+Drittens: Bei systemischer Sklerose zuerst Mycophenolat, bei früher entzündlicher diffuser Form Tocilizumab. Keine hohen Steroide.
+
+Viertens: Myositis-ILD früh und kombiniert behandeln. MDA5-Antikörper mit rascher Verschlechterung heißt Dreifachtherapie und Transplantationszentrum.
+
+Fünftens: Bei RA-ILD gibt es keinen belegten Biologika-Favoriten. Methotrexat ist keine ILD-Therapie, muss aber nicht reflexhaft weg.
+
+Sechstens: Bei progredienter pulmonaler Fibrose ein Antifibrotikum dazu. Zugelassen sind Nintedanib und seit Juli 2026 Nerandomilast. Der G-BA entscheidet Anfang Februar.
+
+Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im ersten Quartal 2027. Am Dienstag geht es weiter mit der axialen Spondyloarthritis. Gute Fahrt und einen guten Tag in der Praxis.
