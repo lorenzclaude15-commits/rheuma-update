@@ -1,0 +1,81 @@
+Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: Myositiden.
+
+Guten Morgen und willkommen zum Rheuma-Update. Heute geht es um die idiopathischen entzündlichen Myopathien, kurz Myositiden. Dazu zählen die Dermatomyositis, die Polymyositis, die immunvermittelte nekrotisierende Myopathie, kurz IMNM, und das Antisynthetase-Syndrom. Die Einschlusskörpermyositis streife ich nur am Rande.
+
+Drei Dinge vorweg, die Sie sich heute merken sollten.
+
+Erstens: Mit Brepocitinib gibt es die erste Tablette, die in einer großen Phase-III-Studie bei Dermatomyositis gewirkt hat. Die Studie VALOR erschien im März 2026 im New England Journal of Medicine. In den USA ist das Medikament seit August 2026 zugelassen. In der EU noch nicht.
+
+Zweitens: Der FcRn-Blocker Efgartigimod hat in der Phase-III-Studie ALKIVIA vor allem bei der nekrotisierenden Myopathie gewirkt. Die Daten wurden im November beim ACR-Kongress vorgestellt und sind noch nicht peer-reviewt.
+
+Drittens: Das Antisynthetase-Syndrom hat erstmals eigene, von ACR und EULAR getragene Klassifikationskriterien. Damit wird es endgültig als eigene Krankheitsgruppe behandelt.
+
+Schauen wir uns das der Reihe nach an.
+
+Leitlinienstand.
+
+Beginnen wir in Deutschland. Die maßgebliche Leitlinie ist die S2k-Leitlinie Myositissyndrome der Deutschen Gesellschaft für Neurologie, Stand Juni 2022, im AWMF-Register unter der Nummer 030-054. Eine eigene Myositis-Leitlinie der Deutschen Gesellschaft für Rheumatologie gibt es nicht. Die Neurologen haben 2022 die Einteilung modernisiert. Die nekrotisierende Myopathie ist eine eigene Entität. Das Antisynthetase-Syndrom gilt nicht mehr als Unterform der Dermatomyositis, sondern steht als eigene Gruppe neben den Overlap-Myositiden. Bei refraktärer Dermatomyositis und Polymyositis wird Rituximab als Option genannt. Und intravenöse Immunglobuline, kurz IVIG, sind für die aktive Dermatomyositis aufgenommen.
+
+Das passt zur Zulassungslage. Das Immunglobulin-Präparat Octagam 10 Prozent ist in Deutschland für die aktive Dermatomyositis bei Erwachsenen zugelassen. Grundlage ist die ProDERM-Studie, NEJM 2022. Darin sprachen nach 16 Wochen 79 Prozent unter IVIG auf die Therapie an, unter Placebo 44 Prozent. Der Unterschied betrug 35 Prozentpunkte, 95-Prozent-Konfidenzintervall 17 bis 53. Der Preis waren thromboembolische Ereignisse bei 6 von 95 Patienten, alle im IVIG-Arm. Das ist bis heute die einzige große randomisierte Studie, auf der eine europäische Zulassung für eine Myositis beruht.
+
+Europäische Therapieempfehlungen der EULAR für die Myositis gibt es bisher nicht. Die umfassendste Leitlinie ist weiterhin die der Britischen Gesellschaft für Rheumatologie von 2022, erschienen in der Zeitschrift Rheumatology. Der Grundalgorithmus ist überall ähnlich. Am Anfang stehen Glukokortikoide, oral etwa 1 Milligramm pro Kilogramm Körpergewicht oder bei schwerem Verlauf als Puls. Von Beginn an kommt ein steroidsparendes Mittel dazu: Methotrexat, Azathioprin, Mycophenolat oder ein Calcineurin-Inhibitor wie Tacrolimus. Bei Lungenbeteiligung meidet man eher Methotrexat. Bei unzureichendem Ansprechen nach etwa 3 Monaten folgen IVIG und Rituximab, bei schwerem Verlauf oder schwerer Schluckstörung auch früher. So fasst es auch eine Übersichtsarbeit der Gruppe aus Barcelona von 2025 zusammen.
+
+Zur Lunge zwei Leitlinien, die in unserer ILD-Folge vom 10. Dezember ausführlich vorkamen. Die gemeinsame Leitlinie der Europäischen Gesellschaft für Pneumologie und der EULAR von 2025 empfiehlt bei Myositis mit Risikofaktoren ein hochauflösendes CT der Lunge zum Screening. Risikofaktoren sind vor allem Antisynthetase-Antikörper, MDA5-Antikörper, amyopathische Dermatomyositis, Mechanikerhände und Arthritis. Ist die Lunge betroffen, wird eine immunsuppressive Therapie stark empfohlen. Die amerikanische Leitlinie von ACR und dem American College of Chest Physicians von 2023 nennt für die Myositis-Lungenerkrankung Mycophenolat, Azathioprin, Rituximab und Calcineurin-Inhibitoren als Erstlinienoptionen. Bei rasch progredienter Lungenerkrankung mit MDA5-Antikörpern wird eine frühe Kombinationstherapie empfohlen, unter anderem mit JAK-Inhibitoren. Das ist Off-Label.
+
+Dann das Tumorscreening. Hier gilt die internationale Leitlinie der IMACS-Gruppe, der International Myositis Assessment and Clinical Studies Group, erschienen 2023 in Nature Reviews Rheumatology. Sie teilt in drei Risikostufen ein. Ein hohes Risiko besteht bei Dermatomyositis mit TIF1-gamma- oder NXP2-Antikörpern, bei Beginn nach dem 40. Lebensjahr, bei hoher anhaltender Krankheitsaktivität, schwerer Schluckstörung oder Hautnekrosen. Bei mindestens zwei dieser Merkmale ist das Risiko hoch. Dann empfiehlt die Leitlinie zusätzlich zum Basis-Screening ein CT von Hals, Thorax, Abdomen und Becken, je nach Konstellation ein PET-CT und Endoskopien, und danach jährliche Basiskontrollen über 3 Jahre. Antisynthetase-Syndrom, Jo-1- und SRP-Antikörper gelten dagegen als Merkmale mit niedrigem Risiko. Eine Übersicht in der Zeitschrift für Rheumatologie von 2024 betont genau diesen Punkt: Antikörper bestimmen und Tumorsuche danach ausrichten.
+
+Neue Studien und Zulassungen.
+
+Die wichtigste Studie des Jahres ist VALOR. Brepocitinib ist ein oraler Hemmer von TYK2 und JAK1. Damit bremst er den Interferon-Signalweg, der bei der Dermatomyositis eine zentrale Rolle spielt. In die Studie wurden 241 Erwachsene mit Dermatomyositis aufgenommen, an 90 Zentren. Sie erhielten 30 Milligramm, 15 Milligramm oder Placebo zusätzlich zur Standardtherapie, über 52 Wochen, mit vorgesehener Reduktion der Glukokortikoide. Primärer Endpunkt war der Total Improvement Score, kurz TIS. Das ist ein zusammengesetzter Wert von 0 bis 100 aus Muskelkraft, Arzt- und Patienteneinschätzung, Funktion, Muskelenzymen und extramuskulärer Aktivität.
+
+Nach 52 Wochen lag der mittlere TIS unter 30 Milligramm bei 46,5, unter Placebo bei 31,2. Der Unterschied betrug 15,3 Punkte, 95-Prozent-Konfidenzintervall 6,7 bis 24,0, p kleiner 0,001. Die Dosis von 15 Milligramm war nicht signifikant besser als Placebo. Alle neun wichtigen sekundären Endpunkte wurden mit 30 Milligramm erreicht, darunter Hautaktivität, Funktion und Steroideinsparung. Der Effekt zeigte sich ab Woche 4. Laut Hersteller erreichten 55 Prozent unter 30 Milligramm eine mindestens moderate Besserung bei minimaler oder keiner Steroiddosis, unter Placebo 30 Prozent. Von den Patienten mit anfangs mindestens 7,5 Milligramm Prednisolon-Äquivalent kamen 62 Prozent auf 2,5 Milligramm oder weniger, unter Placebo 38 Prozent.
+
+Der Preis: Schwere Infektionen traten unter 30 Milligramm bei 10 Prozent auf, unter Placebo bei 1 Prozent. Todesfälle gab es in der Studie nicht. Thrombosen, Malignome und kardiovaskuläre Ereignisse waren laut Hersteller im Placeboarm nicht seltener. Bei 241 Patienten und einem Jahr Beobachtung ist das aber für seltene Ereignisse wenig aussagekräftig.
+
+Die amerikanische Arzneimittelbehörde FDA hat Brepocitinib Ende August 2026 für Erwachsene mit Dermatomyositis zugelassen, in der Dosis 30 Milligramm einmal täglich. Es trägt den für JAK-Inhibitoren üblichen Warnhinweis zu schweren Infektionen, Sterblichkeit, Malignomen, kardiovaskulären Ereignissen und Thrombosen. In der EU ist Brepocitinib nicht zugelassen. Einen Zulassungsantrag bei der Europäischen Arzneimittel-Agentur habe ich in den öffentlichen Quellen nicht gefunden. Es gibt daher auch keine Nutzenbewertung beim Gemeinsamen Bundesausschuss. Nature Reviews Rheumatology hat die Studie 2026 als vielversprechend hervorgehoben. Für Deutschland heißt das: Brepocitinib ist derzeit keine Option. Andere JAK-Inhibitoren wie Tofacitinib werden bei refraktärer Dermatomyositis off-label eingesetzt. Für sie gibt es aber keine vergleichbar große randomisierte Studie.
+
+Die zweite große Studie ist ALKIVIA mit Efgartigimod. Das ist ein Antikörperfragment, das den neonatalen Fc-Rezeptor blockiert und dadurch den Abbau von IgG beschleunigt. In der EU ist es unter dem Namen Vyvgart für die generalisierte Myasthenia gravis zugelassen, inzwischen auch für die CIDP, nicht aber für eine Myositis. ALKIVIA war eine kombinierte Phase-II-III-Studie mit 265 randomisierten Patienten, subkutan über 52 Wochen, mit vorgeschriebener Steroidreduktion. Für die Gesamtgruppe aus IMNM und Dermatomyositis lag der mittlere TIS bei 48,0 gegenüber 32,6 unter Placebo. Der Unterschied betrug 15,4 Punkte, p gleich 0,001. Der primäre Endpunkt war damit erreicht. Entscheidend ist der Blick in die Untergruppen. Bei der IMNM betrug der Unterschied 14,8 Punkte, p gleich 0,005. Die Muskelkraft besserte sich, die Kreatinkinase fiel deutlich stärker als unter Placebo. Bei der Dermatomyositis war der Unterschied mit 14,5 Punkten ähnlich groß, aber nicht signifikant, p gleich 0,11. Zur Sicherheit nennt der Hersteller keine Zahlen, nur ein Profil wie aus früheren Studien bekannt. Die Daten stammen aus einem Late-Breaking-Abstract beim ACR-Kongress 2026 und aus Herstellermitteilungen. Sie sind noch nicht peer-reviewt. Der Hersteller will bis Ende 2026 in den USA die Zulassung für die IMNM beantragen. Ein europäischer Antrag ist nicht bekannt.
+
+Das Ergebnis ist biologisch plausibel. Bei der IMNM mit Antikörpern gegen HMG-CoA-Reduktase oder SRP sind die Autoantikörper selbst pathogen. Wer IgG absenkt, trifft hier den Mechanismus. Genau deshalb wirken bei der IMNM auch IVIG und Plasmapherese gut.
+
+Drittens die Klassifikation. Das CLASS-Projekt hat die 2025 ACR-EULAR-Klassifikationskriterien für das Antisynthetase-Syndrom vorgelegt, angenommen 2025 in den Annals of the Rheumatic Diseases. Grundlage waren knapp 2.000 Fälle und gut 2.000 Kontrollen aus 103 Zentren. Voraussetzung ist mindestens ein klinisches Kernmerkmal: Lungenbeteiligung, Myositis oder Arthritis. Dazu kommen gewichtete Punkte für Mechanikerhände, Hautausschläge, unerklärtes Fieber, Raynaud-Phänomen und den Antisynthetase-Antikörper. Es gibt drei Stufen: sicher, wahrscheinlich und möglich. Für die sichere Stufe ist der Antikörper Pflicht. Ihre Sensitivität lag in der unabhängigen Validierung bei 86,8 Prozent, die Spezifität bei 99,2 Prozent. Wie immer gilt: Klassifikationskriterien sind für Studien gedacht, nicht für die Diagnose im Einzelfall.
+
+Zuletzt die Zelltherapie. Mit CD19-gerichteten CAR-T-Zellen wurden an mehreren Zentren, auch in Deutschland, schwer refraktäre Myositis-Patienten behandelt. Beim EULAR-Kongress 2026 wurde über 50 so behandelte Patienten mit verschiedenen Autoimmunerkrankungen berichtet. Rückfälle traten bei der Myositis am häufigsten auf, nämlich bei 3 von 8 Patienten, alle mit Antisynthetase-Syndrom, im Median nach 13 Monaten. Beim Lupus war es 1 von 28. Das ist ein Kongressbeitrag, nicht peer-reviewt, und betrifft eine hoch selektierte Gruppe. Die Myositis scheint auf diese Therapie also weniger dauerhaft anzusprechen als der Lupus.
+
+Was ändert sich in der Sprechstunde?.
+
+Erstens die Diagnostik. Bei jedem Verdacht auf Myositis gehört ein Myositis-Antikörperprofil dazu. Der Antikörper bestimmt das Organrisiko und das Tumorrisiko. Bei Dermatomyositis mit TIF1-gamma oder NXP2, und erst recht bei Beginn nach 40 Jahren, ist ein erweitertes Tumorscreening nach IMACS angezeigt, mit CT von Hals bis Becken. Bei Antisynthetase-Syndrom, MDA5-Antikörpern und amyopathischer Dermatomyositis gehören Lungenfunktion mit Diffusionskapazität und ein hochauflösendes CT von Anfang an dazu.
+
+Zweitens die Erstlinientherapie. Glukokortikoide plus ein steroidsparendes Mittel von Beginn an. Bei Lungenbeteiligung eher Mycophenolat oder Tacrolimus als Methotrexat. Bei jungen Frauen mit Kinderwunsch Mycophenolat meiden.
+
+Drittens IVIG. Bei aktiver Dermatomyositis, die auf die Standardtherapie nicht ausreichend anspricht, ist IVIG die einzige in Deutschland zugelassene Eskalation. Wirksamkeit belegt ProDERM. Vor jeder Gabe das Thromboserisiko prüfen, langsam infundieren und auf ausreichende Flüssigkeit achten.
+
+Viertens die nekrotisierende Myopathie. Sie wird oft unterschätzt. Bei hoher Kreatinkinase und HMG-CoA-Reduktase- oder SRP-Antikörpern früh eskalieren, mit IVIG und gegebenenfalls Rituximab. Steroide allein reichen meist nicht. Bei HMG-CoA-Reduktase-Antikörpern das Statin absetzen. ALKIVIA bestätigt, dass die IgG-Absenkung hier ein wirksames Prinzip ist.
+
+Fünftens die JAK-Inhibitoren. Brepocitinib zeigt, dass Hemmung des Interferon-Signalwegs bei der Dermatomyositis wirkt. Bei refraktärer, vor allem hautbetonter Dermatomyositis ist Tofacitinib eine Off-Label-Option. Die Auflagen der Europäischen Arzneimittel-Agentur für JAK-Inhibitoren gelten auch hier: Alter ab 65, Rauchen, kardiovaskuläres Risiko, Thrombose- und Malignomrisiko prüfen und dokumentieren. Und VALOR erinnert daran, dass schwere Infektionen unter JAK-Hemmung bei Myositis-Patienten mit Steroiden häufig sind.
+
+Sechstens die Basis. Physiotherapie und Krafttraining sind auch in der aktiven Phase sicher und wirksam. Bei Schluckstörungen früh logopädisch abklären. Und bei Langzeitsteroiden an Osteoporoseprophylaxe und Pneumocystis-Prophylaxe denken.
+
+Ausblick.
+
+Was kommt in den nächsten Monaten? Die Vollpublikation von ALKIVIA wird 2027 erwartet, ebenso die Entscheidung der FDA zur IMNM. Ob Brepocitinib oder Efgartigimod für die Myositis den Weg nach Europa finden, ist offen.
+
+Pfizer prüft Dazukibart, einen Antikörper gegen Interferon beta, in einer globalen Phase-III-Studie bei Dermatomyositis und Polymyositis mit geplant 318 Patienten. Primärer Endpunkt ist ebenfalls der TIS. Der Abschluss ist laut Register erst für 2030 geplant, der Endpunkt wurde im November 2026 noch einmal angepasst. In der Phase-II-Verlängerung, veröffentlicht 2026 im Journal of Rheumatology, erreichten nach 76 Wochen 10 von 15 Patienten mit muskelbetonter Erkrankung eine moderate Besserung. Das sind kleine, offene Daten und daher vorläufig.
+
+Bei der Zelltherapie laufen mehrere Studien mit CD19-CAR-T-Zellen, auch zulassungsorientierte Phase-II-Studien. Nach Rückfällen wurden einzelne Patienten erfolgreich mit BCMA-gerichteten Ansätzen behandelt. Das bleibt bis auf Weiteres Zentren und Studien vorbehalten.
+
+Und schließlich die deutsche Leitlinie. Die S2k-Leitlinie der Neurologen ist von 2022. Eine Aktualisierung habe ich nicht angekündigt gefunden.
+
+Merksätze.
+
+Erstens: Myositis-Antikörper immer bestimmen. Sie steuern Lungen-Screening und Tumorsuche.
+
+Zweitens: Glukokortikoide nie allein. Von Anfang an ein steroidsparendes Mittel, bei Lungenbeteiligung bevorzugt Mycophenolat oder Tacrolimus.
+
+Drittens: IVIG ist die einzige in Deutschland zugelassene Eskalation bei aktiver Dermatomyositis. Thromboserisiko beachten.
+
+Viertens: Brepocitinib wirkt bei Dermatomyositis, ist in den USA zugelassen, in der EU aber nicht. Efgartigimod wirkt bei der IMNM, die Daten sind noch nicht peer-reviewt.
+
+Fünftens: Das Antisynthetase-Syndrom ist eine eigene Krankheit mit eigenen Kriterien. Die Lunge bestimmt die Prognose.
+
+Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im ersten Quartal 2027. Am Dienstag geht es weiter mit Lupusnephritis und Antiphospholipid-Syndrom. Gute Fahrt und einen guten Tag in der Praxis.
