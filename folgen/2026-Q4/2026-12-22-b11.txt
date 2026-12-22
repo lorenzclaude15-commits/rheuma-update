@@ -1,0 +1,107 @@
+Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: Lupusnephritis und Antiphospholipid-Syndrom.
+
+Guten Morgen und willkommen zum Rheuma-Update. Heute geht es um zwei Themen, die in der Sprechstunde oft zusammen auftreten: die Lupusnephritis und das Antiphospholipid-Syndrom, kurz APS. Beim Lupus ist die Niere das Organ, das über die Prognose entscheidet. Und das APS entscheidet über Thrombosen, Schwangerschaften und manchmal ebenfalls über die Niere.
+
+Drei Dinge vorweg, die Sie sich heute merken sollten.
+
+Erstens: Die Europäische Allianz der Rheumatologie-Gesellschaften, kurz EULAR, hat ihre Empfehlungen zur Lupusnephritis im Herbst 2025 komplett neu gefasst. Aus 41 Einzelaussagen sind 13 geworden. Die Kernbotschaft: Kombinationstherapie von Anfang an ist bei aktiver Nephritis jetzt der Standard. Und es gibt klare Zeitziele für die Proteinurie.
+
+Zweitens: Obinutuzumab ist seit Dezember 2025 in der EU für die Lupusnephritis zugelassen, zusammen mit Mycophenolat. Damit haben wir neben Belimumab und Voclosporin eine dritte zugelassene Zusatztherapie. Neue Daten vom ACR-Kongress im November 2026 zeigen, dass Obinutuzumab auch histologisch wirkt.
+
+Drittens: Beim APS gibt es keine neue Therapieleitlinie. Die EULAR-Empfehlungen von 2019 und die deutsche S3-Leitlinie zum Lupus von 2025 gelten weiter. Neue Beobachtungsdaten aus Großbritannien bestätigen aber: Das Rezidivrisiko bleibt trotz Antikoagulation hoch. Und der Lupus-Antikoagulans-Befund ist der stärkste Warnhinweis.
+
+Schauen wir uns das der Reihe nach an.
+
+Leitlinienstand.
+
+Beginnen wir in Deutschland. Maßgeblich ist die S3-Leitlinie zum Management des systemischen Lupus erythematodes der Deutschen Gesellschaft für Rheumatologie, kurz DGRh, Stand Juni 2025. Sie enthält ein eigenes Kapitel zur Lupusnephritis und eines zum sekundären APS. Wichtig zu wissen: Die S3-Leitlinie adaptiert die EULAR-Empfehlungen von 2023. Die neue EULAR-Fassung zur Niere von 2025 ist darin noch nicht enthalten. Dort, wo sich etwas geändert hat, lohnt also der Blick in die europäische Fassung.
+
+Die EULAR-Empfehlungen zum Lupus mit Nierenbeteiligung, Annals of the Rheumatic Diseases 2026, entstanden gemeinsam mit der europäischen Nephrologie. Die wichtigsten Punkte.
+
+Zur Biopsie: Sie wird empfohlen bei anhaltender Proteinurie ab 0,5 Gramm pro Tag oder einem Protein-Kreatinin-Quotienten ab 500 Milligramm pro Gramm, bei glomerulärer Hämaturie oder bei ungeklärtem Abfall der glomerulären Filtrationsrate.
+
+Zu den Zielen, und das ist neu und sehr konkret: Die Nierenfunktion soll sich innerhalb von 3 Monaten stabilisieren oder bessern. Die Proteinurie soll nach 3 Monaten um mindestens 25 Prozent sinken, nach 6 Monaten um mindestens 50 Prozent. Nach 12 Monaten soll der Protein-Kreatinin-Quotient unter 700 Milligramm pro Gramm liegen. Eine komplette renale Remission bedeutet einen Quotienten unter 500.
+
+Zur Initialtherapie bei aktiver Nephritis, vor allem mit ungünstiger Prognose: Empfohlen sind Kombinationen. Entweder Mycophenolat oder niedrig dosiertes intravenöses Cyclophosphamid, jeweils plus Belimumab. Oder Mycophenolat plus ein Calcineurin-Inhibitor, also Voclosporin oder Tacrolimus. Oder Mycophenolat plus Obinutuzumab. Alle drei mit dem höchsten Evidenzgrad 1b und Empfehlungsstärke A. Mycophenolat allein oder Cyclophosphamid allein bleiben Alternativen.
+
+Zu den Glukokortikoiden: Methylprednisolon-Stöße von insgesamt 500 bis 2500 Milligramm, danach Prednison mit 0,3 bis 0,7 Milligramm pro Kilogramm für höchstens 4 Wochen. Innerhalb von 4 bis 6 Monaten auf höchstens 5 Milligramm pro Tag. Nach anhaltender kompletter Remission absetzen.
+
+Zur Dauer: Die Therapie soll nach dem Ansprechen mindestens 3 Jahre laufen. Danach kann man bei anhaltender kompletter Remission die Immunsuppression schrittweise reduzieren.
+
+Zur Nierenprotektion: Hemmung des Renin-Angiotensin-Systems bei Proteinurie oder Hypertonie, Blutdruckziel unter 130 zu 80. Und neu: SGLT2-Hemmer bei stabilen Patientinnen mit anhaltender Proteinurie oder einer GFR unter 60, begonnen nach 6 bis 12 Monaten Immunsuppression. Das ist eine Expertenempfehlung, keine Studienevidenz beim Lupus.
+
+Bei thrombotischer Mikroangiopathie in der Niere unterscheidet EULAR nach Ursache. Bei APS-Nephropathie wird antikoaguliert.
+
+Jetzt das American College of Rheumatology, kurz ACR. Seine Leitlinie zur Lupusnephritis wurde im November 2024 vorgestellt und 2025 in Arthritis Care and Research publiziert. Sie empfiehlt bei Klasse 3 oder 4 eine Dreifachtherapie: Glukokortikoid plus Mycophenolat plus Belimumab, oder Glukokortikoid plus Mycophenolat plus Calcineurin-Inhibitor, oder Glukokortikoid plus niedrig dosiertes Cyclophosphamid plus Belimumab. Praktische Hinweise des ACR: Belimumab bevorzugen bei eingeschränkter Nierenfunktion mit einer GFR bis 45, bei sehr hohem Blutdruck oder viel Chronizität in der Biopsie. Den Calcineurin-Inhibitor bevorzugen bei großer Proteinurie ab 3 Gramm pro Gramm. Prednison startet mit höchstens 0,5 Milligramm pro Kilogramm, maximal 40 Milligramm, und soll nach 6 Monaten bei höchstens 5 Milligramm liegen. Die Gesamtdauer der Immunsuppression nach kompletter Remission: mindestens 3 bis 5 Jahre. Bei reiner Klasse 5 mit Proteinurie ab 1 Gramm pro Gramm empfiehlt das ACR Mycophenolat plus Calcineurin-Inhibitor.
+
+Ein Unterschied zu EULAR: Das ACR nennt Obinutuzumab nur bei refraktärer Nephritis, EULAR dagegen schon in der Erstlinie. Das liegt am Zeitpunkt. Die REGENCY-Studie war bei Fertigstellung der ACR-Leitlinie noch nicht publiziert. Die Nephrologen-Leitlinie KDIGO von 2024 liegt dazwischen. Sie nennt Mycophenolat, niedrig dosiertes Cyclophosphamid, die Kombination mit Belimumab oder mit einem Calcineurin-Inhibitor als gleichwertige Optionen. Einig sind sich alle drei: Hydroxychloroquin für jede Patientin mit Lupusnephritis, sofern keine Kontraindikation besteht.
+
+Zum Antiphospholipid-Syndrom. Die gültige Therapiegrundlage sind die EULAR-Empfehlungen von 2019. Nach erster venöser Thrombose: Vitamin-K-Antagonist mit Ziel-INR 2 bis 3, langfristig. Nach arterieller Thrombose: Vitamin-K-Antagonist, je nach Risiko mit INR 2 bis 3 plus niedrig dosiertem Aspirin oder mit INR 3 bis 4. Rivaroxaban soll bei dreifach positiven Patienten nicht verwendet werden. Direkte orale Antikoagulanzien, kurz DOAKs, sind beim arteriellen APS zu meiden. Die deutsche S3-Leitlinie von 2025 formuliert das für das sekundäre APS noch strenger. Beim arteriellen APS sollen DOAKs nicht verwendet werden, beim thromboembolischen APS mit Hochrisikoprofil sollten sie nicht verwendet werden.
+
+Für die Diagnose wichtig sind die ACR/EULAR-Klassifikationskriterien von 2023. Sie sind ein Punktesystem mit 6 klinischen und 2 Labordomänen. Man braucht jeweils mindestens 3 Punkte. Neu aufgenommen sind die Herzklappenbeteiligung, die Thrombozytopenie und mikrovaskuläre Befunde. IgM-Antikörper zählen deutlich weniger als IgG, das Lupus-Antikoagulans zählt viel. Achtung: Es sind Klassifikationskriterien für Studien, keine Diagnosekriterien. Ein Kommentar in HemaSphere 2026 empfiehlt, Patientinnen, die nur noch die alten Sapporo-Kriterien erfüllen, nicht automatisch die Antikoagulation zu entziehen.
+
+Neue Studien und Zulassungen.
+
+Kommen wir zu den Studien und Zulassungen.
+
+Erstens Obinutuzumab. In der Phase-III-Studie REGENCY, NEJM 2025, erhielten Patientinnen mit aktiver Lupusnephritis Klasse 3 oder 4 entweder Obinutuzumab oder Placebo, jeweils zusätzlich zu Mycophenolat und Glukokortikoiden. Nach 76 Wochen erreichten 46,4 Prozent unter Obinutuzumab eine komplette renale Remission, gegenüber 33,1 Prozent unter Standardtherapie allein. Der Unterschied war statistisch signifikant. Die Europäische Kommission hat Obinutuzumab im Dezember 2025 für die Lupusnephritis Klasse 3 oder 4 zugelassen, in Kombination mit Mycophenolat. Die DGRh hat im September 2026 eine Therapieinformation dazu herausgegeben. Das Schema: je 1000 Milligramm intravenös in Woche 0 und 2, dann in Woche 24 und 26, danach alle 6 Monate. Prämedikation mit Antipyretikum, Antihistaminikum und zum Beispiel 80 Milligramm Methylprednisolon. Vor Beginn Hepatitis-B-Serologie und Immunglobuline bestimmen. Bei einem IgG unter 500 Milligramm pro Deziliter wird pausiert. Eine Nutzenbewertung des Gemeinsamen Bundesausschusses, kurz G-BA, für diese Indikation habe ich bisher nicht gefunden. In England hat die Gesundheitsbehörde NICE Obinutuzumab bei Lupusnephritis Anfang 2026 empfohlen.
+
+Neu vom ACR-Kongress im November 2026, eine Plenarsitzung mit explorativen Analysen aus REGENCY, noch nicht peer-reviewt: Bei Patientinnen mit Wiederholungsbiopsie hatten 52,6 Prozent unter Obinutuzumab keinen histologischen Aktivitätsindex mehr, gegenüber 8,3 Prozent unter Placebo. Das galt gerade für Patientinnen, die klinisch keine komplette Remission erreicht hatten. Auch die B-Zellen im Nierengewebe waren deutlich stärker reduziert. Das spricht dafür, dass die Proteinurie allein die Aktivität in der Niere unterschätzen kann. Dazu passt eine zweite Arbeit vom selben Kongress: Die Proteinurie nach Therapie sagte die histologische Remission nur unvollständig voraus.
+
+Zweitens die bekannten Zulassungen zur Einordnung. Belimumab ist seit 2021 für die Lupusnephritis zugelassen. In BLISS-LN, NEJM 2020, erreichten nach 104 Wochen 43 Prozent ein primär renales Ansprechen, gegenüber 32 Prozent unter Placebo. Voclosporin ist seit 2022 in der EU zugelassen, zusammen mit Mycophenolat. In AURORA 1, Lancet 2021, lag die komplette renale Remission nach 52 Wochen bei 41 gegenüber 23 Prozent. Voclosporin ist nur bis zu einer GFR über 45 vorgesehen. Der G-BA hat für Voclosporin 2023 keinen Zusatznutzen festgestellt, weil keine geeigneten Daten vorlagen. Das ist eine formale Bewertung, keine Aussage gegen die Wirksamkeit.
+
+Drittens eine negative Studie, die man kennen sollte. Secukinumab, also die Hemmung von Interleukin 17, wurde in der Phase-III-Studie SELUNE bei aktiver Lupusnephritis geprüft, publiziert in Rheumatology, Oxford, 2025. 275 Patientinnen wurden randomisiert. Die komplette renale Remission nach 52 Wochen lag bei 24,2 Prozent unter Secukinumab und 36,3 Prozent unter Placebo. Die Studie wurde nach einer geplanten Futility-Analyse vorzeitig beendet. Interleukin 17 ist bei der Lupusnephritis damit kein Therapieziel.
+
+Viertens das APS. Eine große Studie aus Großbritannien, Blood Advances 2026, hat 500 Patientinnen und Patienten mit thrombotischem APS aus 20 Kliniken ausgewertet. Retrospektiv, also mit Vorsicht zu lesen. Das Rezidivrisiko für eine erneute Thrombose lag nach 10 Jahren bei 46 Prozent, obwohl die meisten Hochrisikopatienten Vitamin-K-Antagonisten erhielten. Die meisten Rezidive traten in den ersten 5 Jahren auf. Lupus-Antikoagulans und arterielle Ereignisse waren mit mehr Rezidiven verbunden. Schwere Blutungen gab es bei 6,7 Prozent, am häufigsten intrakranielle Blutungen. Von 74 Patienten, die nach einem Rezidiv die Antikoagulation wechselten, kamen 65 von einem DOAK. Ein statistisch belastbarer Vergleich DOAK gegen Vitamin-K-Antagonist war wegen kleiner Zahlen nicht möglich.
+
+Fünftens Hydroxychloroquin beim primären APS. Eine Metaanalyse in Rheumatology and Therapy 2026 fand bei zusätzlicher Gabe ein um etwa zwei Drittel geringeres Thromboserezidiv. Aber: nur 3 Studien mit 164 Patienten, nur eine davon randomisiert und offen. Das ist ein Signal, keine Evidenz für eine Routineempfehlung.
+
+Sechstens die Schwangerschaft beim Hochrisiko-APS. In der IMPACT-Studie, Annals of the Rheumatic Diseases 2025, erhielten 51 Schwangere mit APS und positivem Lupus-Antikoagulans zusätzlich zu Heparin und Aspirin den TNF-Hemmer Certolizumab, von Woche 8 bis Woche 28. Schwere Schwangerschaftskomplikationen traten bei 20 Prozent auf. In früheren Schwangerschaften derselben Frauen waren es 69 bis 79 Prozent. Wichtig: Das ist eine einarmige Phase-II-Studie ohne Kontrollgruppe. Certolizumab ist für das APS nicht zugelassen, der Einsatz wäre off-label. Eine randomisierte Studie ist nötig.
+
+Was ändert sich in der Sprechstunde?.
+
+Was ändert sich in der Sprechstunde?
+
+Erstens: Proteinurie bei jedem Lupus-Termin messen, als Protein-Kreatinin-Quotient im Spontanurin, und das Sediment ansehen. Ab 500 Milligramm pro Gramm, die anhalten, oder bei glomerulärer Hämaturie früh biopsieren lassen. Darin sind sich EULAR, ACR und KDIGO einig.
+
+Zweitens: Bei aktiver proliferativer Nephritis von Anfang an kombinieren. Mycophenolat allein ist nach EULAR 2025 nur noch die Alternative. Welche Kombination? Bei eingeschränkter Nierenfunktion oder Chronizität eher Belimumab. Bei großer Proteinurie und guter GFR eher Voclosporin oder Tacrolimus. Wer eine sehr gründliche B-Zell-Depletion will und Infusionen alle 6 Monate akzeptiert, Obinutuzumab. Rituximab bleibt off-label und gehört in die refraktäre Situation.
+
+Drittens: Die Zeitziele in die Akte schreiben. Nach 3 Monaten 25 Prozent weniger Proteinurie, nach 6 Monaten 50 Prozent weniger, nach 12 Monaten unter 700 Milligramm pro Gramm. Wer das verfehlt, braucht eine Überprüfung: Wird das Medikament eingenommen? Stimmt die Dosis? Ist eine erneute Biopsie sinnvoll? Dann wechseln.
+
+Viertens: Prednison schneller senken als früher. Nach 4 bis 6 Monaten höchstens 5 Milligramm. Mit Kombinationstherapie ist das realistisch.
+
+Fünftens: Nicht zu früh aufhören. Mindestens 3 Jahre Immunsuppression nach dem Ansprechen, nach ACR 3 bis 5 Jahre. Hydroxychloroquin dauerhaft.
+
+Sechstens: Nierenschutz nicht vergessen. RAS-Hemmer bei Proteinurie, Blutdruck unter 130 zu 80, bei stabiler Krankheit und anhaltender Proteinurie einen SGLT2-Hemmer erwägen. Das gemeinsam mit der Nephrologie.
+
+Siebtens: Bei jeder Lupusnephritis Antiphospholipid-Antikörper bestimmen. Bei positivem Profil und Mikroangiopathie in der Biopsie an eine APS-Nephropathie denken.
+
+Achtens: Beim thrombotischen APS bleibt der Vitamin-K-Antagonist Standard. Bei arteriellem Ereignis, bei Dreifach-Positivität oder positivem Lupus-Antikoagulans keine DOAKs. Wer heute noch ein DOAK hat, sollte überprüft und gegebenenfalls umgestellt werden. Die britischen Daten zeigen: Auch unter Marcumar ist das Rezidivrisiko hoch. Also INR-Qualität prüfen und kardiovaskuläre Risikofaktoren konsequent behandeln.
+
+Neuntens: Bei Kinderwunsch mit APS: niedrig dosiertes Aspirin und Heparin in prophylaktischer Dosis bei obstetrischem APS, therapeutische Dosis bei thrombotischem APS. Vitamin-K-Antagonisten vor der 6. Woche auf Heparin umstellen. Bei Lupusnephritis soll die Erkrankung mindestens 6 Monate ruhig sein. RAS-Hemmer und Mycophenolat vor der Schwangerschaft absetzen.
+
+Ausblick.
+
+Ein Blick nach vorn. Bei der Lupusnephritis läuft die Phase-III-Studie IRIS mit Anifrolumab, dem Antikörper gegen den Typ-1-Interferon-Rezeptor. Geplant sind rund 360 Patientinnen, der primäre Studienabschluss war für September 2026 vorgesehen. Ergebnisse sind noch nicht veröffentlicht. Novartis prüft Ianalumab, einen Antikörper gegen den B-Zell-Aktivierungsfaktor-Rezeptor, in der Phase-III-Studie SIRIUS-LN mit 462 Patientinnen. Sie rekrutiert noch, der Abschluss ist für 2030 geplant.
+
+Für Obinutuzumab erwarten wir in Deutschland noch die Nutzenbewertung durch den G-BA. Beim Lupus ohne Nephritis steht die Entscheidung der Europäischen Kommission nach der positiven Empfehlung vom November 2026 aus. Darüber haben wir in der Lupus-Folge gesprochen.
+
+CD19-gerichtete CAR-T-Zellen werden bei refraktärer Lupusnephritis weiter in frühen Studien geprüft. EULAR erwähnt sie 2025 als neue Option für Ausnahmefälle. Dazu kommt eine eigene Folge.
+
+Beim APS fehlen weiterhin große randomisierte Studien zu neuen Therapien. EULAR hat mit dem EAPSDAS erstmals einen Aktivitätsscore für das APS entwickelt, der noch prospektiv validiert werden muss. Und vom ACR-Kongress 2026, noch nicht peer-reviewt: Antikörper gegen den Phosphatidylserin-Prothrombin-Komplex sagten in einer Schwangerschaftskohorte Komplikationen besser voraus als das Lupus-Antikoagulans. Ob das in die Routinediagnostik gehört, ist offen.
+
+Merksätze.
+
+Zum Schluss die Merksätze.
+
+Erstens: Lupusnephritis früh erkennen. Proteinurie ab 500 Milligramm pro Gramm, die anhält, ist eine Biopsie-Indikation.
+
+Zweitens: Bei aktiver Nephritis von Anfang an kombinieren. Mycophenolat plus Belimumab, plus Calcineurin-Inhibitor oder plus Obinutuzumab. Obinutuzumab ist seit Dezember 2025 zugelassen.
+
+Drittens: Zeitziele nach EULAR 2025: Proteinurie minus 25 Prozent nach 3 Monaten, minus 50 Prozent nach 6 Monaten, unter 700 nach 12 Monaten. Prednison nach 4 bis 6 Monaten auf höchstens 5 Milligramm.
+
+Viertens: Mindestens 3 Jahre Erhaltungstherapie, Hydroxychloroquin für immer.
+
+Fünftens: Thrombotisches APS: Vitamin-K-Antagonist. Keine DOAKs bei arteriellem Ereignis, Dreifach-Positivität oder Lupus-Antikoagulans.
+
+Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im ersten Quartal 2027. Am Donnerstag, an Heiligabend, geht es um die pulmonale Hypertonie bei Kollagenosen. Ich wünsche Ihnen gute Fahrt, einen guten Tag in der Praxis und schöne Feiertage.
