@@ -1,0 +1,93 @@
+Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: Pulmonale Hypertonie bei Kollagenosen.
+
+Guten Morgen und willkommen zum Rheuma-Update. Heute, an Heiligabend, geht es um ein Thema, das in der rheumatologischen Sprechstunde oft zu spät auffällt: die pulmonale Hypertonie bei Kollagenosen. Gemeint ist vor allem die pulmonal arterielle Hypertonie, kurz PAH, bei systemischer Sklerose, aber auch bei Lupus, Mischkollagenose und Sjögren-Erkrankung.
+
+Drei Dinge vorweg, die Sie sich heute merken sollten.
+
+Erstens: Seit Juli 2025 gibt es mit der S2k-Leitlinie der Deutschen Gesellschaft für Rheumatologie zur systemischen Sklerose erstmals eine deutsche Leitlinie, die das jährliche Screening auf pulmonale Hypertonie und die initiale Zweierkombination ausdrücklich festschreibt. Die EULAR-Empfehlungen zur Sklerodermie sagen dasselbe.
+
+Zweitens: Sotatercept ist in der EU seit August 2024 zugelassen, seit Januar 2026 auch für die funktionelle Klasse 4. Zwei große Phase-III-Studien im New England Journal of Medicine 2025 zeigen, dass das Medikament harte Ereignisse um etwa drei Viertel senkt. Bei Kollagenosen braucht es aber einen besonderen Blick auf Blutungen.
+
+Drittens: Mit Ralinepag gibt es eine positive Phase-III-Studie im Lancet 2026 für einen neuen oralen Prostazyklin-Rezeptor-Agonisten. Seralutinib dagegen hat seinen primären Endpunkt knapp verfehlt.
+
+Leitlinienstand.
+
+Beginnen wir mit den Grundlagen, die alle aktuellen Papiere teilen. Seit den Leitlinien der Europäischen Gesellschaft für Kardiologie und der Europäischen Atemwegsgesellschaft von 2022, kurz ESC/ERS 2022, gilt eine niedrigere Schwelle. Eine pulmonale Hypertonie liegt vor, wenn der mittlere pulmonal arterielle Druck in Ruhe über 20 Millimeter Quecksilbersäule liegt. Für die präkapilläre Form kommt ein pulmonaler Gefäßwiderstand über 2 Wood-Einheiten hinzu, bei normalem Wedge-Druck. Der Weltkongress zur pulmonalen Hypertonie, das 7. World Symposium 2024, hat diese Definition bestätigt.
+
+Warum ist das für uns Rheumatologen so wichtig? Das Behandlungsalgorithmus-Papier des Weltkongresses, Chin und Kollegen im European Respiratory Journal 2024, nennt klare Zahlen. 8 bis 12 Prozent der Menschen mit systemischer Sklerose entwickeln eine PAH. Die Kollagenose-assoziierte PAH ist nach der idiopathischen Form die zweitgrößte Gruppe in Therapiestudien, mit 30 bis 40 Prozent der Teilnehmenden. Die Sklerodermie-assoziierte PAH hat die schlechteste Prognose aller Untergruppen. In neueren Kohorten nähert sich das mediane Überleben 8 Jahren, das ist besser als früher, aber deutlich schlechter als bei idiopathischer PAH.
+
+Nun zur deutschen Leitlinie. Die S2k-Leitlinie Diagnostik und Therapie der systemischen Sklerose, AWMF-Register 060-014, Stand Juli 2025, gültig bis 2030, enthält ein eigenes Kapitel zur PAH. Vier Empfehlungen sind wichtig. Erstens: Diagnostik und Therapie sollen nach den Leitlinien der Kardiologie und Pneumologie erfolgen, also nach ESC/ERS 2022. Zweitens: Bei systemischer Sklerose soll jährlich eine Risikobeurteilung für pulmonale Hypertonie stattfinden, mit Anamnese, Untersuchung und Biomarkern wie dem NT-proBNP, also dem N-terminalen pro-B-Typ natriuretischen Peptid, und einer Echokardiographie, die erwogen werden soll. Drittens: Ob ein Rechtsherzkatheter nötig ist, soll anhand der Screening-Befunde entschieden werden, zum Beispiel mit dem DETECT-Algorithmus. Bei ungeklärter, anhaltender Luftnot soll der Rechtsherzkatheter erfolgen. Viertens: Die initiale Therapie soll, wenn keine Kontraindikation besteht, eine Kombination aus Endothelin-Rezeptor-Antagonist und Phosphodiesterase-5-Hemmer sein. Diese Empfehlung hat starken Konsens mit 100 Prozent.
+
+Eine eigene gültige deutsche AWMF-Leitlinie zur pulmonalen Hypertonie bei Erwachsenen gibt es nicht. In Deutschland gelten die ESC/ERS-Leitlinien 2022, die von der Deutschen Gesellschaft für Kardiologie 2024 kommentiert wurden.
+
+Die ESC/ERS-Leitlinie empfiehlt bei systemischer Sklerose ebenfalls die jährliche Abklärung. Bei Erwachsenen mit mehr als 3 Jahren Krankheitsdauer, einer forcierten Vitalkapazität von mindestens 40 Prozent und einer Diffusionskapazität unter 60 Prozent wird der DETECT-Algorithmus empfohlen. DETECT ist zweistufig. Zuerst fließen Lungenfunktion, NT-proBNP, Harnsäure und EKG in einen Punktwert ein. Erst wenn dieser über der Schwelle liegt, folgen Echokardiographie und dann der Rechtsherzkatheter.
+
+Die EULAR-Empfehlungen zur Behandlung der systemischen Sklerose, Update 2023, publiziert in den Annals of the Rheumatic Diseases 2025, sind hier deckungsgleich. Die Kombination aus Phosphodiesterase-5-Hemmer und Endothelin-Rezeptor-Antagonist soll als Erstlinientherapie erwogen werden, Evidenzgrad 1a, Empfehlungsgrad A. Das ist gegenüber 2017 neu. Intravenöses Epoprostenol wird für fortgeschrittene Klasse 3 und 4 empfohlen. Andere Prostazyklin-Analoga oder Rezeptor-Agonisten, also etwa Selexipag, und Riociguat können erwogen werden. Und ausdrücklich nicht empfohlen ist eine Antikoagulation mit Warfarin bei Sklerodermie-PAH.
+
+Wo liegen die Unterschiede? Die deutsche Leitlinie bleibt beim Screening etwas weicher. Sie sagt, eine Echokardiographie soll erwogen werden. Eine aktuelle Übersicht von Giuggioli und Kollegen in Rheumatology Advances in Practice 2026 liest die ESC/ERS-Leitlinie strenger und fordert mindestens ein Echo pro Jahr. Spannend ist auch ein europäischer Delphi-Konsens von Del Galdo und Kollegen, ebenfalls Rheumatology Advances in Practice 2026. Dort fanden 100 Prozent der Rheumatologen DETECT sehr nützlich, aber nur 55 Prozent der Kardiologen und Pneumologen. Einen Konsens gab es nicht. Einig war man sich nur, dass die Echokardiographie im Zentrum steht und mit Biomarkern und Symptomen kombiniert werden sollte.
+
+Zu Lupus und Mischkollagenose: Hier ist die Datenlage dünn. ESC/ERS 2022 und der Weltkongress empfehlen grundsätzlich denselben Therapiealgorithmus wie bei idiopathischer PAH. Bei Lupus und Mischkollagenose kann zusätzlich eine Immunsuppression erwogen werden. Diese Empfehlung stützt sich auf Fallserien, nicht auf randomisierte Studien.
+
+Neue Studien und Zulassungen.
+
+Jetzt zu den Studien und Zulassungen. Das wichtigste Medikament der letzten zwei Jahre ist Sotatercept. Es ist ein Fusionsprotein, das Aktivin-Signale abfängt und damit gezielt am Gefäßumbau ansetzt, nicht nur an der Gefäßweite. Es wird alle 3 Wochen unter die Haut gespritzt.
+
+Die Grundlage war die STELLAR-Studie, NEJM 2023, mit 323 Patienten in Klasse 2 und 3 unter stabiler Hintergrundtherapie. Die 6-Minuten-Gehstrecke stieg nach 24 Wochen um rund 40 Meter gegenüber Placebo. Darauf beruht die EU-Zulassung vom 22. August 2024.
+
+Dann kamen 2025 zwei Studien mit harten Endpunkten. Die ZENITH-Studie, Humbert und Kollegen, NEJM 2025, schloss 172 Hochrisiko-Patienten ein, alle bereits unter Zweier- oder Dreierkombination. Der kombinierte Endpunkt aus Tod, Lungentransplantation und Krankenhausaufnahme wegen PAH-Verschlechterung sank um 76 Prozent, die Hazard Ratio lag bei etwa 0,24. Zum Vergleich der Einzelkomponenten: Krankenhausaufnahmen wegen PAH 9 Prozent gegenüber 50 Prozent, Transplantationen 1 Prozent gegenüber 7 Prozent, Todesfälle 8 Prozent gegenüber 15 Prozent. Die Gesamtsterblichkeit allein war aber nach der vorab festgelegten Testhierarchie nicht signifikant. Die Studie wurde bei einer Zwischenanalyse wegen Wirksamkeit vorzeitig beendet.
+
+Die HYPERION-Studie, McLaughlin und Kollegen, NEJM 2025, prüfte Sotatercept früh, innerhalb des ersten Jahres nach Diagnose, bei 320 Patienten mit mittlerem oder hohem Risiko. Eine klinische Verschlechterung trat bei 11 Prozent unter Sotatercept und bei 37 Prozent unter Placebo auf, Hazard Ratio 0,24, p kleiner 0,001. Der Effekt kam vor allem durch weniger Abnahme der Belastbarkeit zustande. Die häufigsten Nebenwirkungen waren Nasenbluten bei 32 Prozent und Teleangiektasien bei 26 Prozent.
+
+Seit dem 19. Januar 2026 ist Sotatercept in der EU auch für die funktionelle Klasse 4 zugelassen. Der Gemeinsame Bundesausschuss, kurz G-BA, hat zweimal bewertet. Im März 2025 für Klasse 2 bis 3, auf Basis von STELLAR: Anhaltspunkt für einen geringen Zusatznutzen. Im August 2026 für Klasse 4, auf Basis von ZENITH: Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen. Positiv bewertet wurde die deutliche Reduktion der Krankheitsverschlechterung. Bei Gesamtüberleben und Gehstrecke zeigte sich kein signifikanter Unterschied. Die Unsicherheit lag vor allem darin, ob im Placeboarm genug parenterale Prostazykline eingesetzt wurden.
+
+Was heißt das speziell für Kollagenosen? Eine gepoolte Auswertung aller drei Studien für die Kollagenose-Untergruppe wurde im Mai 2026 als Poster auf dem Kongress der amerikanischen Thoraxgesellschaft vorgestellt, Souza und Kollegen. Mehr als 70 Prozent hatten eine Sklerodermie. Sotatercept senkte auch hier das Risiko für Tod, Transplantation oder Krankenhausaufnahme. Das ist aber noch nicht peer-reviewt, und genaue Effektgrößen liegen mir nicht vor. Die Autoren betonen selbst, dass die Untergruppen klein sind. Zur Kollagenose-PAH mit gleichzeitiger interstitieller Lungenerkrankung gibt es nur eine Fallserie mit 7 Patienten aus dem Journal of Clinical Medicine 2025. Sie zeigt Verbesserungen von Gehstrecke und Widerstand, ist aber ohne Kontrollgruppe und darf nur als Hypothese gelten.
+
+Zur Sicherheit, laut Fachinformation und EMA: Vor jeder der ersten 5 Gaben müssen Hämoglobin und Thrombozyten kontrolliert werden, danach alle 3 bis 6 Monate. Bei Thrombozyten dauerhaft unter 50 Tausend pro Mikroliter darf nicht begonnen werden. Der Weltkongress warnt ausdrücklich vor Blutungen bei Patienten mit gastrointestinalen Gefäßveränderungen, und das betrifft bei Sklerodermie besonders die Wassermelonen-Magen genannte antrale vaskuläre Ektasie, kurz GAVE, und die ohnehin häufigen Teleangiektasien.
+
+Eine weitere Zulassung betrifft die Einnahme. Seit dem 27. September 2024 gibt es in der EU eine Fixkombination aus Macitentan und Tadalafil in einer Tablette. Sie ist als Ersatztherapie für Erwachsene in Klasse 2 bis 3 zugelassen, die beide Wirkstoffe bereits einzeln einnehmen. Für die initiale Kombination bei Neudiagnose ist sie formal nicht zugelassen.
+
+Neu ist außerdem Ralinepag, ein oraler Prostazyklin-Rezeptor-Agonist, der einmal täglich gegeben wird. Die ADVANCE OUTCOMES-Studie, McLaughlin und Kollegen, Lancet 2026, hat 728 Patienten eingeschlossen. Eine klinische Verschlechterung trat bei 18 Prozent unter Ralinepag und bei 36 Prozent unter Placebo auf, Hazard Ratio 0,45. Allerdings brachen 19 Prozent unter Ralinepag die Therapie wegen Nebenwirkungen ab, gegenüber 3 Prozent unter Placebo, meist wegen Kopfschmerz. Eine EU-Zulassung gibt es nach meinem Recherchestand noch nicht. Wie viele Kollagenose-Patienten eingeschlossen waren, konnte ich nicht prüfen.
+
+Und ein Negativbefund: Seralutinib, ein inhalativer Kinase-Hemmer, hat in der Phase-III-Studie PROSERA mit 390 Patienten den primären Endpunkt verfehlt. Die Gehstrecke stieg um 13 Meter, p gleich 0,032, bei einem vorab festgelegten Signifikanzniveau von 0,025. Das sind Herstellerangaben vom Februar 2026, noch nicht peer-reviewt.
+
+Zuletzt ein Hinweis zur pulmonalen Hypertonie bei Lungenfibrose, also der Gruppe 3. Hier ist Vorsicht geboten. Endothelin-Rezeptor-Antagonisten und Riociguat haben bei interstitieller Lungenerkrankung keinen Nutzen gezeigt oder sogar geschadet. Inhalatives Treprostinil ist in den USA für diese Situation zugelassen, in der EU nicht. Deshalb ist die saubere Abgrenzung zwischen PAH und Lungen-assoziierter pulmonaler Hypertonie bei Sklerodermie so wichtig, und gehört ins Expertenzentrum.
+
+Was ändert sich in der Sprechstunde?.
+
+Was heißt das konkret für Ihre Sprechstunde?
+
+Erstens: Jede Patientin und jeder Patient mit systemischer Sklerose bekommt einmal im Jahr eine strukturierte Risikobeurteilung für pulmonale Hypertonie. Dazu gehören Fragen nach Belastungsdyspnoe, das NT-proBNP, die Lungenfunktion mit Diffusionskapazität und eine Echokardiographie. Erfüllt jemand die DETECT-Kriterien, also mehr als 3 Jahre Krankheitsdauer und Diffusionskapazität unter 60 Prozent, rechnen Sie DETECT.
+
+Zweitens: Ein isoliert fallender Diffusionswert ohne Fibrose im CT ist ein Warnsignal. Bei ungeklärter Luftnot gehört der Patient zum Rechtsherzkatheter, und zwar in ein Zentrum für pulmonale Hypertonie.
+
+Drittens: Die Therapieentscheidung trifft das PH-Zentrum, aber Sie sollten wissen, was Standard ist. Bei Neudiagnose einer Kollagenose-PAH ohne relevante Lungenerkrankung startet man mit Endothelin-Rezeptor-Antagonist plus Phosphodiesterase-5-Hemmer. Wird nach 3 bis 4 Monaten kein niedriges Risiko erreicht, folgt eine dritte Substanz, zum Beispiel Selexipag oder Sotatercept.
+
+Viertens: Bei Sotatercept sind Sie als Rheumatologe gefragt. Fragen Sie nach Teer-Stuhl und Anämie, denken Sie an GAVE, und prüfen Sie kritisch, ob eine laufende Antikoagulation wirklich nötig ist. Eine routinemäßige Antikoagulation bei Kollagenose-PAH wird ohnehin nicht empfohlen.
+
+Fünftens: Bei Lupus- oder Mischkollagenose-PAH, besonders bei hoher Krankheitsaktivität, sprechen Sie mit dem PH-Zentrum über eine zusätzliche Immunsuppression.
+
+Und sechstens: Wenn Sie wegen digitaler Ulzera bereits Bosentan oder Sildenafil geben, ist das keine ausreichende PAH-Therapie. Das ersetzt nicht das Screening.
+
+Ausblick.
+
+Was kommt als Nächstes? Die gepoolte Kollagenose-Analyse zu Sotatercept muss noch als Volltext erscheinen. Dann wissen wir, wie groß der Effekt bei Sklerodermie wirklich ist und wie häufig Blutungen in dieser Gruppe sind. Die Langzeitdaten aus der offenen Verlängerungsstudie SOTERIA werden außerdem zeigen, ob die Wirkung über Jahre anhält.
+
+Für Ralinepag ist eine Zulassung zu erwarten, Zeitpunkt und Indikation in der EU sind aber offen. Bei Seralutinib entscheidet sich, ob eine weitere Phase-III-Studie folgt.
+
+Und auf rheumatologischer Seite bleibt die große Frage, ob wir mit früherer Diagnose, also bei Widerstandswerten knapp über 2 Wood-Einheiten, die Prognose verbessern. Randomisierte Daten dazu gibt es noch nicht. Ich halte Sie hier auf dem Laufenden.
+
+Merksätze.
+
+Zum Schluss die Merksätze.
+
+Erstens: Systemische Sklerose heißt jährliches PH-Screening, mit NT-proBNP, Lungenfunktion, Echo und gegebenenfalls DETECT.
+
+Zweitens: Die Grenze liegt bei einem Mitteldruck über 20 und einem Widerstand über 2 Wood-Einheiten.
+
+Drittens: Startet eine Kollagenose-PAH, dann mit Endothelin-Rezeptor-Antagonist plus Phosphodiesterase-5-Hemmer.
+
+Viertens: Sotatercept senkt harte Ereignisse um etwa drei Viertel, aber bei Sklerodermie an Blutungen und GAVE denken.
+
+Fünftens: Keine routinemäßige Antikoagulation bei Kollagenose-PAH.
+
+Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im ersten Quartal 2027. Am Dienstag geht es um die Sjögren-Erkrankung. Ich wünsche Ihnen frohe Weihnachten, ruhige Feiertage und, falls Sie heute Dienst haben, einen guten Tag in der Praxis.
