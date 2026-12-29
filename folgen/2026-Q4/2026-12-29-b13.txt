@@ -1,0 +1,95 @@
+Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: Sjögren-Erkrankung.
+
+Guten Morgen und willkommen zum Rheuma-Update. Heute, am Dienstag zwischen den Jahren, geht es um die Sjögren-Erkrankung. Jahrzehntelang war das die Krankheit, bei der wir in der Sprechstunde viel erklären, aber wenig gezielt behandeln konnten. Das ändert sich gerade.
+
+Drei Dinge vorweg, die Sie sich heute merken sollten.
+
+Erstens: Mit Ianalumab, einem Antikörper gegen den BAFF-Rezeptor, hat die amerikanische Arzneimittelbehörde FDA am 15. Dezember 2026 die erste gezielte Therapie für die schwere Sjögren-Erkrankung zugelassen. Die beiden Phase-III-Studien NEPTUNUS-1 und NEPTUNUS-2 sind im New England Journal of Medicine 2026 erschienen. Der Effekt ist allerdings klein. In der EU läuft das Zulassungsverfahren noch.
+
+Zweitens: Ein zweites Wirkprinzip folgt. Dazodalibep, ein CD40-Ligand-Antagonist, hat im November 2026 eine positive Phase-III-Studie mit knapp 650 Patienten vorgelegt. Und der FcRn-Blocker Nipocalimab hat eine positive Phase-II-Studie im Lancet 2025 und ist jetzt in Phase III.
+
+Drittens: Der Leitlinienstand bleibt vorerst alt. Gültig sind die EULAR-Empfehlungen von 2019 und die Leitlinie der British Society for Rheumatology, erschienen 2025. Eine deutsche AWMF-Leitlinie zur Sjögren-Erkrankung habe ich nicht gefunden. Und auch der Name ist neu: Aus dem Sjögren-Syndrom wird offiziell die Sjögren-Erkrankung.
+
+Leitlinienstand.
+
+Beginnen wir mit dem Namen. Der internationale Rom-Konsensus zur Nomenklatur, erschienen in Nature Reviews Rheumatology 2025, empfiehlt den Begriff Sjögren-Erkrankung, englisch Sjögren disease, abgekürzt SjD. Das Wort Syndrom wurde gestrichen, weil es nach einem unklaren Symptombündel klingt. Patientenvertreter haben gleichberechtigt mit abgestimmt. Auch die Unterscheidung primär und sekundär fällt im klinischen Alltag weg. Tritt die Erkrankung zusammen mit einer anderen Kollagenose auf, etwa einer rheumatoiden Arthritis oder einem Lupus, heißt sie jetzt assoziierte Sjögren-Erkrankung. Die Trennung in primär und assoziiert bleibt nur noch für Studien bestehen.
+
+Nun zu den Empfehlungen. Die maßgebliche europäische Grundlage sind weiterhin die EULAR-Empfehlungen zur topischen und systemischen Therapie, veröffentlicht in den Annals of the Rheumatic Diseases 2020. Sie sind älter als zwei Jahre, aber bisher nicht ersetzt. Ihr Kern lässt sich in vier Sätzen sagen.
+
+Erstens: Trockenheit wird zuerst lokal behandelt. Vor der Therapie der Mundtrockenheit soll die Restfunktion der Speicheldrüsen gemessen werden. Bei leichter Funktionsstörung reichen Lutschtabletten und zuckerfreier Kaugummi. Bei mittlerer Funktionsstörung kommen Muskarin-Agonisten wie Pilocarpin infrage. Ist keine Restfunktion mehr da, bleiben Speichelersatzmittel. Am Auge stehen künstliche Tränen und Gele am Anfang, nachts Salben. Immunsuppressive Augentropfen wie Ciclosporin oder autologe Serumaugentropfen sind schweren, refraktären Verläufen vorbehalten.
+
+Zweitens: Fatigue und Schmerzen sollen auf andere Ursachen untersucht werden, etwa Schilddrüse, Depression oder Fibromyalgie. Bei Gelenk- und Muskelschmerzen sind einfache Analgetika möglich, Opioide sollen vermieden werden.
+
+Drittens: Systemische Therapie richtet sich nach dem befallenen Organ und nach dem ESSDAI. ESSDAI steht für EULAR Sjögren's Syndrome Disease Activity Index, ein Score über 12 Organdomänen. Glukokortikoide sollen so niedrig und so kurz wie möglich gegeben werden, möglichst 5 Milligramm Prednisolon-Äquivalent oder weniger. Immunsuppressiva wie Methotrexat, Leflunomid, Azathioprin oder Mycophenolat dienen als Kortisonsparer. B-Zell-gerichtete Therapien wie Rituximab oder Belimumab sind für schwere, refraktäre systemische Verläufe gedacht. Wichtig: All das ist in Deutschland für die Sjögren-Erkrankung Off-Label. Eine zugelassene systemische Immuntherapie gibt es in der EU bis heute nicht.
+
+Viertens: Ein B-Zell-Lymphom wird nach Subtyp und Stadium gemeinsam mit der Hämatologie behandelt.
+
+Die British Society for Rheumatology hat ihre Leitlinie für Erwachsene und Kinder in Rheumatology 2025 aktualisiert. Sie geht in dieselbe Richtung, legt aber mehr Gewicht auf Alltagsmaßnahmen gegen Trockenheit: Luftbefeuchter, Brillen mit Seitenschutz gegen Verdunstung, und Omega-3-Fettsäuren. Hydroxychloroquin wird gegen Trockenheit nicht empfohlen. Bei Gelenkbeteiligung ist es nach dem EULAR-Algorithmus zusammen mit Methotrexat ein üblicher erster Schritt.
+
+Und Deutschland? Eine gültige Leitlinie der Deutschen Gesellschaft für Rheumatologie oder ein Eintrag im AWMF-Register zur Sjögren-Erkrankung war bei meiner Recherche nicht auffindbar. Eine deutschsprachige Übersicht von Witte und Ernst aus Hannover, Aktuelle Rheumatologie 2024, verweist ausdrücklich auf die EULAR-Empfehlungen. Vom American College of Rheumatology gibt es ebenfalls keine eigene Sjögren-Leitlinie. In den USA wird auf die Leitlinien der Sjögren's Foundation verwiesen.
+
+Neue Studien und Zulassungen.
+
+Jetzt zu den Studien. Hier ist in den letzten 24 Monaten mehr passiert als im Jahrzehnt davor.
+
+Beginnen wir mit Ianalumab. Das ist ein voll humaner Antikörper gegen den BAFF-Rezeptor. Er wirkt doppelt: Er blockiert das Überlebenssignal BAFF und depletiert B-Zellen über zelluläre Zytotoxizität. Die Ergebnisse der Zulassungsstudien NEPTUNUS-1 und NEPTUNUS-2 hat die Gruppe um Xavier Mariette im Oktober 2026 im New England Journal of Medicine veröffentlicht. Zusammen wurden 779 Patienten mit aktiver Erkrankung eingeschlossen. Behandelt wurde mit 300 Milligramm subkutan, einmal im Monat, gegen Placebo. Primärer Endpunkt war die Änderung des ESSDAI nach 48 Wochen.
+
+In NEPTUNUS-1 mit 275 Patienten sank der ESSDAI unter Ianalumab um 6,4 Punkte, unter Placebo um 5,1 Punkte. Der Unterschied beträgt 1,3 Punkte, p gleich 0,0496. In NEPTUNUS-2 mit 504 Patienten sank der ESSDAI unter monatlicher Gabe um 6,5 Punkte gegenüber 5,5 Punkten unter Placebo. Unterschied 1 Punkt, p gleich 0,04. Die Gabe nur alle drei Monate war nicht signifikant besser als Placebo.
+
+Wie ist das einzuordnen? Beide Studien sind formal positiv, aber knapp. Die Differenz liegt unter der Schwelle, die meist als klinisch relevante Verbesserung gilt, nämlich 3 ESSDAI-Punkte. Das schreibt auch der Jahresrückblick in Clinical and Experimental Rheumatology 2026. Die Ansprechrate, also eine Verbesserung um mindestens 5 Punkte, war in NEPTUNUS-1 mit 57 Prozent gegen 48 Prozent nicht signifikant verschieden. Und die Symptome, also Trockenheit, Fatigue und Schmerz, gemessen mit ESSPRI und einem Symptomtagebuch, haben sich nicht relevant von Placebo unterschieden. Die Autoren selbst schreiben, der Effekt sei klein. Ein Grund ist die hohe Placebo-Antwort. Sie kommt vermutlich auch daher, dass die ESSDAI-Werte vieler Patienten zu Studienbeginn schwankten.
+
+Interessanter ist die Untergruppe mit hoher Aktivität. Bei einem ESSDAI über 13 betrug der gepoolte Unterschied 2,8 Punkte zugunsten von Ianalumab. Genau dafür hat die FDA am 15. Dezember 2026 zugelassen: für Erwachsene mit schwerer Sjögren-Erkrankung. Die Fachinformation beschreibt als Studienpopulation einen ESSDAI über 13. Handelsname in den USA ist Khondaya. Die Zweijahresdaten der Verlängerungsstudie, vorgestellt auf dem ACR-Kongress 2026 und noch nicht peer-reviewt, zeigen eine weiter sinkende Aktivität. Nach 108 Wochen lag der ESSDAI im Mittel 7,5 Punkte unter dem Ausgangswert, und 65 Prozent hatten eine niedrige Krankheitsaktivität. Ohne Placebo-Vergleich ist das aber nur begrenzt aussagekräftig.
+
+Zur Sicherheit: Schwere Nebenwirkungen waren unter Ianalumab nicht häufiger als unter Placebo. Häufiger waren Reaktionen an der Einstichstelle, bei 27 bis 30 Prozent gegenüber etwa 3 Prozent unter Placebo, außerdem systemische Injektionsreaktionen und Neutropenien. Die erste Injektion erfolgt mit Prämedikation unter Aufsicht. Vor Beginn ist ein Hepatitis-B-Screening nötig. Lebendimpfungen sollen mindestens 4 Wochen vorher abgeschlossen sein. Für Europa gilt: Novartis hat den Antrag im ersten Quartal 2026 bei der EMA eingereicht. Eine Empfehlung des Ausschusses für Humanarzneimittel, kurz CHMP, lag bis zur Novembersitzung nicht vor. Ein G-BA-Verfahren gibt es entsprechend noch nicht.
+
+Das zweite neue Wirkprinzip ist Dazodalibep von Amgen. Es blockiert den CD40-Liganden und damit die Kostimulation zwischen T- und B-Zellen. In der Phase-III-Studie OASIZ-301 wurden 648 Patienten mit einem ESSDAI von mindestens 5 behandelt, im Mittel lag er bei 10. Nach 48 Wochen sank der ESSDAI unter 1500 Milligramm alle 4 Wochen intravenös um 5,6 Punkte, unter Placebo um 3,8 Punkte. Unterschied 1,8 Punkte, p kleiner 0,001. Die Gabe von 3000 Milligramm alle 12 Wochen erreichte einen Unterschied von 1,4 Punkten, p gleich 0,01. Anders als bei Ianalumab verbesserte sich unter der vierwöchentlichen Dosis auch die Trockenheit signifikant. Häufigere Nebenwirkungen waren Nasopharyngitis, Harnwegsinfekte, Bluthochdruck und Infusionsreaktionen. Thromboembolien traten nicht vermehrt auf. Das ist wichtig, weil frühere CD40-Ligand-Antikörper genau daran gescheitert sind. Diese Daten stammen aus einer Pressemitteilung des Herstellers und einem Late-Breaker beim ACR-Kongress 2026. Sie sind noch nicht peer-reviewt. Einen Zulassungsantrag gibt es noch nicht.
+
+Dritter Kandidat ist Telitacicept, ein Fusionsprotein gegen BAFF und APRIL. In einer chinesischen Phase-III-Studie mit 381 anti-SSA-positiven Patienten sank der ESSDAI nach 24 Wochen unter 160 Milligramm wöchentlich um 4,4 Punkte, unter Placebo nur um 0,6 Punkte, p kleiner 0,0001. Vorgestellt wurde das beim ACR-Kongress 2025, ebenfalls noch nicht peer-reviewt. Die auffallend niedrige Placebo-Antwort macht einen Vergleich mit den westlichen Studien schwierig. Eine Zulassung gibt es nur in China.
+
+Vierter Kandidat ist der FcRn-Blocker Nipocalimab. Er senkt IgG und damit auch Autoantikörper wie Anti-Ro. In der Phase-II-Studie DAHLIAS, publiziert im Lancet 2025, sank der klinische ESSDAI unter 15 Milligramm pro Kilogramm alle zwei Wochen nach 24 Wochen um 2,65 Punkte stärker als unter Placebo, p gleich 0,002. Die niedrige Dosis war wirkungslos. Das ist Phase II und damit vorläufig. In der EU ist Nipocalimab bisher nur für die Myasthenie zugelassen.
+
+Und eine Enttäuschung gab es auch. Der FcRn-Blocker Efgartigimod wurde in der Phase-III-Studie UNITY im Herbst 2026 vorzeitig gestoppt. Ein unabhängiges Gremium hielt es nach einer Zwischenanalyse für unwahrscheinlich, dass der primäre Endpunkt erreicht wird.
+
+Zum Schluss dieses Abschnitts noch etwas aus der Versorgungsforschung. In einer spanischen Kohorte mit 314 Patienten und 9,5 Jahren Beobachtung entwickelten 3,5 Prozent ein Non-Hodgkin-Lymphom. Stärkster unabhängiger Risikofaktor war die Kryoglobulinämie. Und eine Studie mit 134 Patienten zeigte: Ein routinemäßiger Ultraschall der Speicheldrüsen bei beschwerdefreien Patienten fand praktisch keine Lymphome. Gezielt eingesetzt, bei Schwellung oder systemischer Aktivität, war die Bildgebung dagegen hilfreich.
+
+Was ändert sich in der Sprechstunde?.
+
+Was heißt das nun für Montagmorgen in der Praxis?
+
+Erstens: Die meisten Ihrer Sjögren-Patienten betrifft das Neue nicht. Wer vor allem trocken und müde ist, ohne systemische Aktivität, wird weiter lokal und symptomatisch behandelt. Ianalumab hat genau diese Beschwerden nicht verbessert. Das ehrlich zu sagen, ist Teil der Aufklärung, denn viele Patienten lesen bereits von der ersten Sjögren-Therapie.
+
+Zweitens: Erheben Sie den ESSDAI. Bisher war er vor allem ein Studieninstrument. Mit der US-Zulassung für einen ESSDAI über 13 wird er zur Eintrittskarte für die neuen Medikamente. Wer heute systemisch behandelt, sollte die Aktivität also strukturiert dokumentieren, Domäne für Domäne.
+
+Drittens: Bis zur EU-Zulassung bleibt alles Off-Label. Für systemische Verläufe heißt das wie bisher: niedrig dosiertes Kortison, Methotrexat, Leflunomid, Azathioprin oder Mycophenolat je nach Organ, und bei schwerer Vaskulitis, Kryoglobulinämie oder Neuropathie Rituximab. Eine kleine niederländische Studie mit 46 Patienten, RepurpSS-II im Lancet Rheumatology 2026, stützt die Kombination von Leflunomid und Hydroxychloroquin. Das ist ein vorläufiges Signal, kein Standard. Ein Import von Ianalumab aus den USA ist zwar rechtlich als Einzelfall denkbar, für die Praxis aber derzeit kein realistischer Weg.
+
+Viertens: Denken Sie an das Lymphom. Risikomarker sind persistierende Parotisschwellung, Kryoglobuline, niedriges Komplement C4, eine monoklonale Gammopathie, Purpura und hohe systemische Aktivität. Diese Patienten brauchen engere Kontrollen. Eine routinemäßige Bildgebung aller Patienten ist dagegen nicht sinnvoll.
+
+Fünftens: Die neue Sprache. Sprechen Sie von Sjögren-Erkrankung. Und schreiben Sie bei einer begleitenden rheumatoiden Arthritis künftig assoziierte, nicht sekundäre Sjögren-Erkrankung in den Arztbrief.
+
+Ausblick.
+
+Was kommt als Nächstes?
+
+Für Ianalumab erwarten wir 2027 eine Empfehlung der EMA. Danach folgt die frühe Nutzenbewertung durch den G-BA. Spannend wird, ob die EMA die Indikation ähnlich eng fasst wie die FDA, also auf hohe Aktivität begrenzt.
+
+Für Dazodalibep läuft die zweite Phase-III-Studie OASIZ-303 bei Patienten mit hoher Symptomlast, aber geringer systemischer Aktivität. Sie sollte Ende 2026 abgeschlossen sein. Das ist die Gruppe, die in der Praxis am häufigsten ist. Fällt die Studie positiv aus, wäre das der erste Wirknachweis gegen Trockenheit und Fatigue durch eine Immuntherapie.
+
+Nipocalimab wird in der Phase-III-Studie DAFFODIL bei mittelschwerer bis schwerer Erkrankung geprüft. Der TYK2-Hemmer Deucravacitinib, in der EU bereits für die Psoriasis zugelassen, wird in der Phase-III-Studie POETYK SjS-1 untersucht. Ergebnisse erwartet der Hersteller 2027. Und Telitacicept wird nach einer Lizenzvereinbarung auch außerhalb Chinas entwickelt.
+
+Methodisch tut sich ebenfalls etwas. Neue zusammengesetzte Endpunkte wie STAR und CRESS kombinieren systemische Aktivität, Patientenurteil, Speichel- und Tränenfluss sowie Laborwerte. Sie sollen die hohe Placebo-Antwort beim ESSDAI abfangen und auch Trockenheit erfassen.
+
+Merksätze.
+
+Zum Schluss die Merksätze.
+
+Erstens: Es heißt jetzt Sjögren-Erkrankung, und statt sekundär sagen wir assoziiert.
+
+Zweitens: Gültige Leitlinien sind EULAR 2019 und BSR 2025. Eine deutsche AWMF-Leitlinie gibt es nicht. Trockenheit wird zuerst lokal behandelt, systemische Aktivität organbezogen nach ESSDAI.
+
+Drittens: Ianalumab ist seit 15. Dezember 2026 in den USA für schwere Sjögren-Erkrankung zugelassen. Der Effekt ist klein, etwa 1 ESSDAI-Punkt gegenüber Placebo, bei hoher Aktivität knapp 3 Punkte. Symptome bessern sich nicht. In der EU ist es noch nicht zugelassen.
+
+Viertens: Dazodalibep ist das nächste neue Wirkprinzip, mit 1,8 Punkten Unterschied und besserer Trockenheit, aber bislang nur als Kongressdaten.
+
+Fünftens: Lymphomrisiko kennen, Kryoglobuline und C4 bestimmen, Bildgebung gezielt statt routinemäßig.
+
+Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im ersten Quartal 2027, dann hoffentlich mit einer Entscheidung der EMA. Am Donnerstag, an Silvester, geht es um die rheumatoide Arthritis, Teil 2: schwer behandelbare Verläufe, Deeskalation und Komorbiditäten. Ich wünsche Ihnen einen ruhigen Jahresausklang.
