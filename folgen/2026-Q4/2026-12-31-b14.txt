@@ -1,0 +1,109 @@
+Rheuma-Update. Themenfolge, Stand viertes Quartal 2026: Rheumatoide Arthritis II: D2T-RA, Deeskalation, Komorbiditäten.
+
+Guten Morgen und willkommen zum Rheuma-Update. Heute ist Silvester, der letzte Tag des Jahres, und wir bleiben bei der rheumatoiden Arthritis, kurz RA. Heute geht es um Patienten, bei denen trotz mehrerer moderner Medikamente nichts richtig greift, um die Reduktion in Remission und um Begleiterkrankungen.
+
+Drei Dinge vorweg, die Sie sich heute merken sollten.
+
+Erstens: Schwer behandelbar ist nicht gleich entzündlich aktiv. Synovialbiopsien zeigen: Ein Teil der sogenannten D2T-RA hat kaum Synovitis, aber viel Schmerz.
+
+Zweitens: Deeskalation ja, Absetzen nein. Das sagen S3-Leitlinie, EULAR und jetzt auch das neu gefasste Disease-Management-Programm. Die Studie ARCTIC REWIND liefert die Zahlen.
+
+Drittens: Bei den Komorbiditäten verschiebt sich der Blick. Thromboserisiko unter JAK-Inhibitoren, Lunge und Gewicht rücken in den Fokus.
+
+Schauen wir uns das der Reihe nach an.
+
+Leitlinienstand.
+
+Beginnen wir mit dem Leitlinienstand.
+
+Was heißt eigentlich D2T-RA? D2T steht für das englische difficult to treat, also schwer zu behandeln. Die Definition stammt von der EULAR, der europäischen Rheumaliga, aus dem Jahr 2021, Erstautor György Nagy, erschienen in den Annals of the Rheumatic Diseases. Drei Kriterien müssen alle erfüllt sein. Erstens: Versagen von mindestens 2 Biologika oder zielgerichteten synthetischen Basistherapeutika mit unterschiedlichem Wirkprinzip, nach Versagen der konventionellen Therapie. Zweitens: Zeichen einer weiterhin problematischen Erkrankung. Etwa mäßige Aktivität, nicht reduzierbare Steroide, radiologische Progression oder Beschwerden trotz kontrollierter Entzündung. Drittens: Arzt oder Patient empfinden die Situation als problematisch.
+
+Das zweite Kriterium umfasst bewusst auch Patienten ohne messbare Entzündung. Die EULAR-Punkte zum Management der D2T-RA von 2022 beruhen überwiegend auf Expertenkonsens. Kernaussage: Zuerst klären, ob überhaupt noch eine Entzündung vorliegt. Die Diagnose überprüfen. Bei unklarem Befund Ultraschall einsetzen. Mitdenken, was Beschwerden sonst erklären kann: Fibromyalgie, Arthrose, Adipositas, Depression, mangelnde Therapietreue. Und Schmerz, Fatigue, Funktion und Selbstwirksamkeit gezielt adressieren, nicht nur den Entzündungswert.
+
+Was sagt die neue deutsche S3-Leitlinie zur Therapie der rheumatoiden Arthritis vom August 2026? Eine eigene Empfehlung zur D2T-RA enthält sie nicht. Bei Empfehlung 8, dem Vorgehen nach Versagen eines Biologikums oder JAK-Inhibitors, steht aber ein klarer Hinweis. Wiederholtes Wechseln innerhalb derselben Wirkstoffklasse, etwa ein dritter TNF-Hemmer, ist nur bei wenigen Patienten erfolgreich. Bevorzugt soll ein anderes Wirkprinzip gewählt oder eine strukturierte Neubewertung im Sinne des D2T-Konzepts erwogen werden. Beim Wechsel von JAK-Inhibitor zu JAK-Inhibitor rät sie mangels randomisierter Daten zu Zurückhaltung.
+
+Zur Deeskalation ist die S3-Leitlinie eindeutig. Empfehlung 9: Nach Absetzen der Glukokortikoide und bei anhaltender Remission von mindestens 6 Monaten kann eine Dosisreduktion der Basistherapie erwogen werden. Und, als Sollte-Empfehlung: Die Basistherapie sollte nicht vollständig abgesetzt werden. Das Ausschleichen soll schrittweise, eng kontrolliert und mit einem vorher festgelegten Plan für den Schub erfolgen. Eine feste Reihenfolge, ob zuerst das Biologikum oder zuerst Methotrexat reduziert wird, gibt die Leitlinie nicht vor.
+
+Die EULAR-Empfehlungen 2025 sehen das genauso. Die amerikanische ACR-Leitlinie von 2021 ist etwas strenger und bevorzugt bedingt das Fortführen der vollen Therapie.
+
+Neu für Deutschland ist das Disease-Management-Programm, kurz DMP, rheumatoide Arthritis. Der Gemeinsame Bundesausschuss, kurz G-BA, hat am 19. November 2026 die Anlagen zum DMP komplett neu gefasst. Das DMP übernimmt die Linie der Leitlinie: Deeskalation nach mindestens 6 Monaten Remission ohne Steroide, durch Dosisreduktion oder Intervallverlängerung, kein vollständiges Absetzen, gemeinsame Entscheidung mit dem Patienten. Neu ist ein eigener Abschnitt zu Komorbiditäten: Herz-Kreislauf, interstitielle Lungenerkrankung, Diabetes, Depression, Malignome, Infektionen und Osteoporose. Das Osteoporoserisiko soll einmal jährlich klinisch eingeschätzt werden. Jeder Patient soll Zugang zu einer strukturierten Schulung bekommen. In Kraft tritt die Neufassung nach Veröffentlichung im Bundesanzeiger. Nach der Fristenregel des Beschlusses dürfte das der 1. April 2027 sein. Das ist meine Ableitung, ein fester Termin war noch nicht veröffentlicht.
+
+Neue Studien und Zulassungen.
+
+Kommen wir zu den Studien und Zulassungen. Zuerst die D2T-RA.
+
+Wie häufig ist das Problem? Das FORWARD-Register aus den USA hat 20 Jahre Daten ausgewertet, publiziert 2026 in ACR Open Rheumatology. Von 6.575 Patienten mit neuer fortgeschrittener Therapie erhielten 10,9 Prozent ein drittes Biologikum oder einen JAK-Inhibitor. Sie nahmen häufiger Steroide, 47 gegen 33 Prozent.
+
+Die wichtigste Frage bei diesen Patienten lautet: Ist da noch Entzündung? Schon 2021 haben Maya Buch und Kollegen in Nature Reviews Rheumatology zwei Gruppen unterschieden. PIRRA, die persistierend entzündliche refraktäre RA. Und NIRRA, die nicht-entzündliche refraktäre RA, bei der vor allem Schmerz und andere Faktoren die Beschwerden treiben. Eine italienische Arbeit aus Padua und Ferrara hat das jetzt mit Gewebe untermauert, publiziert in den Annals of the Rheumatic Diseases 2026, Erstautor Alessandro Giollo. 93 Patienten erhielten eine ultraschallgesteuerte Synovialbiopsie. Bei NIRRA war das fibröse, entzündungsarme Muster am häufigsten, 47,6 Prozent gegenüber 13,9 Prozent bei PIRRA. Gleichzeitig hatten NIRRA-Patienten mehr Schmerz und nahmen häufiger Opioide, obwohl die Aktivitätsscores ähnlich waren. Eine kleine Beobachtungsstudie, aber sie bestätigt: Ein hoher DAS28 kann vor allem Schmerz abbilden.
+
+Welche Therapie hilft bei D2T-RA? Eine systematische Literaturübersicht aus Wien, Erstautorin Golnaz Shams, erschienen 2026 in RMD Open, hat 131 Studien ausgewertet. Ergebnis: Basistherapeutika wirken auch bei Mehrfachversagen noch, JAK-Inhibitoren zeigten nach mehreren Biologika weiter Wirksamkeit, allerdings mit Blick auf das kardiovaskuläre und das Malignomrisiko. Für nichtmedikamentöse Maßnahmen gegen Schmerz und Fatigue ist die Evidenz sehr schwach. Eine Phase-III-Studie speziell für D2T-RA gibt es bisher nicht.
+
+Kann Gewebe die Auswahl steuern? In der britischen STRAP-Studie mit 208 Patienten sagten Gensignaturen aus der Synovialis das Ansprechen auf Etanercept, Tocilizumab oder Rituximab ordentlich voraus, so Nature Communications 2025. Noch ist das kein Routinetest.
+
+Ein Blick auf neue Moleküle. Beim ACR-Kongress im November 2026 wurde die chinesische Phase-III-Studie TARA vorgestellt. 458 Patienten nach Biologikaversagen erhielten den JAK1- und TYK2-Hemmer Girocitinib oder Tofacitinib. ACR50 nach 24 Wochen: 73 Prozent gegen 49,5 Prozent. Das ist noch nicht peer-reviewt, die Studie ist rein chinesisch, und Girocitinib ist in der EU nicht zugelassen.
+
+Jetzt zur Deeskalation. Die wichtigsten randomisierten Daten kommen aus Norwegen, aus dem Studienprogramm ARCTIC REWIND. Im ersten Teil, publiziert 2024 in Lancet Rheumatology, waren 160 Patienten in anhaltender Remission unter konventioneller Basistherapie. Drei Arme: stabile Dosis, halbe Dosis, oder halbe Dosis mit späterem Absetzen. Schubfreies Überleben nach 3 Jahren: 80 Prozent bei stabiler Dosis, 57 Prozent bei halber Dosis, 38 Prozent beim Absetzen. Der Unterschied zur stabilen Therapie betrug 23 beziehungsweise 40 Prozentpunkte, beide signifikant. Die Nichtunterlegenheit wurde verfehlt. Aber: Mehr als ein Drittel der Absetzgruppe blieb 3 Jahre ohne Schub.
+
+Im zweiten Teil wurde der TNF-Hemmer reduziert. 99 Patienten in mindestens 12 Monaten Remission. Vier Monate halbe Dosis, dann Absetzen, oder stabile Fortführung. Nach 3 Jahren waren 25 Prozent der Absetzgruppe schubfrei, gegen 85 Prozent unter stabilem TNF-Hemmer. Die Hazard Ratio für einen Schub lag bei 9,4. Mehr Patienten brauchten Steroide, 23 gegen 13 Prozent. Diese 3-Jahres-Daten stammen aus einem Kongressabstract des ACR 2023 und sind noch nicht vollständig peer-reviewt publiziert. Nach 12 Monaten, publiziert, waren es 63 gegen 5 Prozent Schübe. Die gute Nachricht aus beiden Teilen: Die meisten Patienten erreichten nach Wiederaufnahme der vollen Therapie erneut eine Remission.
+
+Eine kleine Versorgungsstudie aus Newcastle, Rheumatology Advances in Practice 2025, mit 37 Patienten zeigt: Mit festem Reduktionsplan blieben 62 Prozent in Remission, 35 Prozent hatten einen Schub, und alle nachuntersuchten Schübe ließen sich wieder einfangen.
+
+Zu Zulassungen. Einen neuen Wirkstoff für die RA habe ich bei der Europäischen Arzneimittel-Agentur, kurz EMA, für die letzten 24 Monate nicht gefunden. Es kommen aber weitere Biosimilars, zum Beispiel im Februar 2026 positive Stellungnahmen für Fubelv, ein Etanercept-Biosimilar, und Tuyory, ein Tocilizumab-Biosimilar. Ein G-BA-Nutzenbewertungsverfahren zu einem neuen RA-Wirkstoff habe ich für diesen Zeitraum nicht gefunden.
+
+Komorbiditäten.
+
+Kommen wir zu den Komorbiditäten, weil sie bei schwer behandelbaren Patienten oft die Therapiewahl bestimmen.
+
+Erstens Thrombose und Herz. Die schwedische Registerstudie von Maxime Raffray, vorgestellt beim EULAR-Kongress 2026, umfasst über 25.000 RA-Patienten. Venöse Thromboembolien pro 1.000 Patientenjahre: 8,3 unter JAK-Inhibitoren, 7,3 unter IL-6-Hemmern, 5,9 unter Rituximab, 4,3 unter TNF-Hemmern, 4,0 unter Abatacept. Die adjustierte Hazard Ratio für JAK-Inhibitoren gegenüber TNF-Hemmern lag bei 1,89. Grob gesagt: Behandelt man 250 Patienten ein Jahr lang mit einem JAK-Inhibitor statt einem TNF-Hemmer, tritt etwa eine zusätzliche Thrombose auf. Das ist noch nicht peer-reviewt, passt aber zu ORAL Surveillance, NEJM 2022. Die Warnhinweise der EMA von 2023 gelten unverändert für die ganze Klasse. Im August 2026 kam ein Rote-Hand-Brief zu Ritlecitinib, einem JAK-Hemmer bei Alopecia areata, der dieselben Klassenwarnungen übernimmt.
+
+Für das kardiovaskuläre Risiko gilt weiter die EULAR-Empfehlung zu entzündlichen Gelenkerkrankungen von 2017, Erstautorin Rabia Agca. Risiko mindestens alle 5 Jahre und nach Therapiewechsel abschätzen, bei RA den Risikowert mit dem Faktor 1,5 multiplizieren, wenn das Rechenmodell die RA nicht schon enthält, und Lipide sowie Blutdruck nach den allgemeinen Leitlinien behandeln.
+
+Zweitens Diabetes und Steroide. Die S3-Leitlinie begrenzt Glukokortikoide auf 3 Monate und betont, dass eine chronische orale Steroidtherapie mit erhöhter Mortalität verbunden ist. Bei Patienten mit Diabetes sollte sie nicht eingesetzt werden.
+
+Drittens Adipositas. Übergewicht erhöht gemessene Aktivität und Schmerz und senkt das Ansprechen auf manche Biologika. Neu sind Daten zu GLP-1-Analoga, also Semaglutid und Tirzepatid. Im amerikanischen RISE-Register, vorgestellt beim ACR 2026, Erstautor Nicholas McCormick, wurden über 1.100 Patienten mit RA oder Psoriasis-Arthritis ausgewertet. Pro 5 Prozent Gewichtsabnahme sank der RAPID3-Score, ein Fragebogen-Aktivitätsmaß, um 0,3 Punkte, und die Chance auf eine klinisch relevante Besserung stieg um 14 Prozent. Das ist eine Assoziation aus Beobachtungsdaten, noch nicht peer-reviewt. Eine randomisierte Studie fehlt. GLP-1-Analoga sind in Deutschland nur für Diabetes und Adipositas zugelassen, nicht für die RA, und zur Gewichtsreduktion keine Kassenleistung.
+
+Viertens Fibromyalgie, Depression und noziplastischer Schmerz. Sie treiben bei NIRRA die Scores, nicht die Synovitis. Hier hilft kein weiteres Biologikum.
+
+Fünftens die Lunge. Die amerikanische Leitlinie des American College of Rheumatology und der Thoraxmediziner, kurz ACR-CHEST, von 2023 empfiehlt bei Risikopatienten Lungenfunktion und hochauflösende CT. Die S3-Leitlinie verlangt frühe interdisziplinäre Abklärung mit der Pneumologie und bei progredienter Lungenerkrankung frühzeitig ein Antifibrotikum. Risikofaktoren sind unter anderem höheres Alter, männliches Geschlecht, Rauchen und hohe Rheumafaktor- oder Anti-CCP-Titer. Bei progredienter Fibrose ist Nintedanib zugelassen. In der Subgruppe mit RA-Lungenerkrankung verlangsamte es den Abfall der forcierten Vitalkapazität deutlich, minus 83 gegen minus 199 Milliliter pro Jahr.
+
+Was ändert sich in der Sprechstunde?
+
+Was bedeutet das alles für die Sprechstunde?
+
+Erstens: Bevor Sie das dritte oder vierte Wirkprinzip ansetzen, halten Sie inne. Stimmt die Diagnose? Nimmt der Patient die Medikamente? Ist da Synovitis? Ein Ultraschall der schmerzhaften Gelenke klärt oft mehr als der nächste DAS28. Achten Sie auf die Diskrepanz: viele druckschmerzhafte, wenig geschwollene Gelenke, hohes Patientenurteil, normales CRP. Das spricht eher für eine nicht-entzündliche Komponente.
+
+Zweitens: Bei echter persistierender Entzündung das Wirkprinzip wechseln, nicht innerhalb der Klasse kreisen. Nach TNF-Hemmer und IL-6-Hemmer kommen Abatacept, Rituximab oder ein JAK-Inhibitor in Frage, Letzterer nach dokumentierter Risikoabwägung.
+
+Drittens: Bei NIRRA nicht eskalieren, sondern Schmerz, Schlaf, Stimmung und Bewegung behandeln.
+
+Viertens: Deeskalation nur bei anhaltender Remission von mindestens 6 Monaten und erst nach Absetzen der Steroide. Erst Dosis reduzieren oder Intervall verlängern, nicht absetzen. Sprechen Sie offen über die Zahlen: Beim Absetzen des TNF-Hemmers bleibt nur etwa jeder Vierte über 3 Jahre schubfrei. Legen Sie vorab fest, was bei einem Schub passiert, und geben Sie dem Patienten einen schnellen Termin.
+
+Fünftens: Komorbiditäten systematisch erfassen, so wie es das neue DMP ab voraussichtlich April 2027 verlangt. Kardiovaskuläres Risiko mindestens alle 5 Jahre, Osteoporoserisiko jährlich, Impfstatus, Rauchen, Diabetes, Stimmung und körperliche Aktivität.
+
+Sechstens: Übergewicht aktiv ansprechen. Eine GLP-1-Therapie hat eine eigene Indikation, keine rheumatologische.
+
+Ausblick.
+
+Was kommt als Nächstes?
+
+Zur D2T-RA läuft in Europa das Forschungsprojekt STRATA-FIT. Es soll prospektiv prüfen, welche Therapie bei welchem D2T-Typ hilft. Die Wiener Übersicht von 2026 war dafür die Grundlage.
+
+Zur Deeskalation wird in den Niederlanden die Studie PATIO ausgewertet. 160 Patienten unter Biologika reduzieren die Dosis entweder nach Krankheitsaktivität allein oder zusätzlich mit einem Vorhersagemodell, das bei einem Schubrisiko ab 35 Prozent den nächsten Reduktionsschritt stoppt. Ergebnisse stehen noch aus. Auch die vollständige Publikation der 3-Jahres-Daten von ARCTIC REWIND zum TNF-Hemmer erwarten wir.
+
+Bei neuen Wirkprinzipien für die refraktäre RA sind T-Zell-Engager und CAR-T-Zellen in frühen Studien. Beim EULAR 2026 sprachen in einer deutschen Fallserie mit dem T-Zell-Engager Teclistamab 15 von 16 Patienten mit verschiedenen refraktären Autoimmunerkrankungen an, darunter auch RA. Sehr vorläufig, mehr dazu in Block 25.
+
+Merksätze.
+
+Zum Schluss die Merksätze zum Mitnehmen.
+
+Eins: D2T-RA heißt Versagen von mindestens 2 Biologika oder JAK-Inhibitoren mit unterschiedlichem Wirkprinzip plus weiterhin problematische Erkrankung. Das ist nicht automatisch aktive Entzündung.
+
+Zwei: Erst prüfen, ob Synovitis vorliegt, mit Ultraschall und im Zweifel mit Gewebe. Bei Entzündung das Wirkprinzip wechseln, nicht in derselben Klasse kreisen. Ohne Entzündung Schmerz, Stimmung, Gewicht und Funktion behandeln.
+
+Drei: Deeskalation nur nach mindestens 6 Monaten Remission ohne Steroide, durch Dosisreduktion oder Intervallverlängerung, nicht durch Absetzen. Beim TNF-Absetzen bleibt nur jeder Vierte 3 Jahre schubfrei.
+
+Vier: JAK-Inhibitoren verdoppeln etwa das Thromboserisiko gegenüber TNF-Hemmern. Bei Thrombose- oder kardiovaskulärem Risiko andere Wirkprinzipien bevorzugen.
+
+Fünf: Das neue DMP rheumatoide Arthritis, voraussichtlich ab April 2027, verlangt systematisches Komorbiditäts-Screening, jährliche Osteoporose-Einschätzung und Zugang zur Patientenschulung.
+
+Alle Quellen mit Links finden Sie in den Shownotes. Dieser Podcast ist eine KI-gestützte Zusammenfassung zur Fortbildung und ersetzt weder Fachinformation noch Leitlinie im Original. Das nächste Update zu diesem Thema kommt im zweiten Quartal 2027. Am Dienstag geht es um die eosinophile Granulomatose mit Polyangiitis und die Hypereosinophilie. Kommen Sie gut ins neue Jahr, und einen guten Tag.
